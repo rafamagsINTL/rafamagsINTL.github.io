@@ -232,6 +232,12 @@ section.tight{padding:30px 0 90px}
 .sol-note::first-letter{color:var(--orange)}
 .spark .line{stroke-dasharray:600;stroke-dashoffset:0;animation:sparkdraw 5s var(--ease) infinite}
 @keyframes sparkdraw{0%{stroke-dashoffset:600}50%,100%{stroke-dashoffset:0}}
+/* tabuleiro do Lance a Lance: o cavalo faz o L até a casa laranja */
+.sol .board{position:absolute;right:-8px;bottom:-10px;width:118px;height:118px;z-index:-1;opacity:.85;transform:rotate(-14deg);-webkit-mask:linear-gradient(135deg,transparent 10%,#000 55%);mask:linear-gradient(135deg,transparent 10%,#000 55%)}
+.board .move{stroke-dasharray:70;animation:boarddraw 4s var(--ease) infinite}
+@keyframes boarddraw{0%{stroke-dashoffset:70}50%,100%{stroke-dashoffset:0}}
+.board .hit{transform-box:fill-box;transform-origin:center;animation:boardhit 4s ease-out infinite}
+@keyframes boardhit{0%,45%{opacity:.3;transform:scale(.6)}55%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}
 .link.one span+span{background:var(--orange);box-shadow:0 0 14px var(--orange);animation-name:travel}
 @media (max-width:1060px){.solutions{grid-template-columns:1fr 1fr}}
 @media (max-width:700px){.solutions{grid-template-columns:1fr}.sol{min-height:0}}
