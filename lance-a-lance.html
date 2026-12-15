@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lance a Lance · magaRAW</title>
+<meta name="description" content="Lance a Lance: analisa suas partidas do Chess.com com o Stockfish no próprio navegador. Uma solução magaRAW.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="magaRAW">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Lance a Lance · magaRAW">
+<meta property="og:description" content="Lance a Lance: analisa suas partidas do Chess.com com o Stockfish no próprio navegador. Uma solução magaRAW.">
+<meta property="og:url" content="https://rafamagsintl.github.io/lance-a-lance.html">
+<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="maga.raw">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0812">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=10">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=10">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=10">
+<script>document.documentElement.classList.add('js')</script>
+<script src="main.js?v=10" defer></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grid"></div><div class="grain"></div></div>
+
+<nav class="top"><div class="wrap">
+  <a class="brand" href="./"><img class="mark" src="star-mark.webp?v=10" alt="" width="34" height="34"><span>maga<span class="raw">RAW</span></span></a>
+  <div class="nav-links">
+    <a href="./#solucoes">Soluções</a>
+    <a href="./#abordagem">Abordagem</a>
+    <a class="btn btn-ghost" href="https://github.com/rafamagsINTL">GitHub</a>
+  </div>
+</div></nav>
+
+<header class="hero hero-sm"><div class="wrap">
+  <a class="back load" href="./#solucoes">← Todas as soluções</a>
+  <div class="product-head load d1">
+    <div class="ico-tile lg"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5.5" r="2.8"/><path d="M9 10.5h6"/><path d="M10.2 10.5 8.6 18"/><path d="M13.8 10.5 15.4 18"/><path d="M6.5 21h11l-1-3h-9z"/></svg></div>
+    <span class="badge"><span class="live"></span>Em uso</span>
+    <span class="badge muted">Roda no seu PC</span>
+  </div>
+  <h1 class="display load d2">Lance a Lance</h1>
+  <p class="sub load d3">Busca suas partidas no Chess.com e revisa cada lance com o Stockfish, direto no navegador: onde o jogo virou, o que era melhor e os erros que se repetem.</p>
+</div></header>
+
+<section class="tight"><div class="wrap">
+  <div class="diagram reveal">
+    <div class="node">
+      <div class="node-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
+      <b>Chess.com</b><small>suas partidas</small>
+    </div>
+    <div class="link one" aria-hidden="true"><span></span><span></span></div>
+    <div class="node hub">
+      <div class="node-ico"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5.5" r="2.8"/><path d="M9 10.5h6"/><path d="M10.2 10.5 8.6 18"/><path d="M13.8 10.5 15.4 18"/><path d="M6.5 21h11l-1-3h-9z"/></svg></div>
+      <b>Lance a Lance</b><small>Stockfish no navegador</small>
+    </div>
+    <div class="link one" aria-hidden="true"><span></span><span></span></div>
+    <div class="node">
+      <div class="node-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+      <b>Você</b><small>revisão e treino</small>
+    </div>
+  </div>
+</div></section>
+
+<section class="tight"><div class="wrap">
+  <div class="kicker reveal">Recursos</div>
+  <h2 class="title reveal" style="--d:.06s">Cada erro vira treino.</h2>
+  <div class="features" style="margin-top:44px">
+    <div class="reveal"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></div>
+      <h3>Revisão lance a lance</h3><p>Tabuleiro, barra de avaliação e cada lance classificado, do melhor à capivarada.</p>
+    </div></div>
+    <div class="reveal" style="--d:.08s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+      <h3>Puzzles com os seus erros</h3><p>Os momentos decisivos das suas partidas viram exercícios: ache o lance melhor.</p>
+    </div></div>
+    <div class="reveal" style="--d:.16s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></div>
+      <h3>Onde você erra</h3><p>Mapa de calor, aberturas, cores, peças e horários mostram os padrões que se repetem.</p>
+    </div></div>
+    <div class="reveal" style="--d:.24s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+      <h3>Explicações opcionais</h3><p>Com uma chave da API do Claude, os lances ganham explicações. A chave fica só no seu navegador.</p>
+    </div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <div class="kicker reveal">Como funciona</div>
+    <h2 class="title reveal" style="--d:.06s">Do usuário à lição.</h2>
+    <div class="timeline" style="margin-top:40px">
+      <div class="tl-item reveal"><div class="tl-dot">1</div><div><h3>Você digita seu usuário</h3><p>As partidas vêm da API pública do Chess.com. Sem login e sem senha.</p></div></div>
+      <div class="tl-item reveal" style="--d:.1s"><div class="tl-dot">2</div><div><h3>O Stockfish analisa</h3><p>O motor roda no próprio navegador e avalia cada posição de cada partida.</p></div></div>
+      <div class="tl-item reveal" style="--d:.2s"><div class="tl-dot">3</div><div><h3>Você revisa e treina</h3><p>Revisão lance a lance, puzzles com os seus erros e os padrões do seu jogo.</p></div></div>
+    </div>
+  </div>
+  <div class="reveal" style="--d:.15s">
+    <div class="panel">
+      <div class="panel-head"><i></i><i></i><i></i><em>por baixo do capô</em></div>
+      <dl>
+        <dt>Interface</dt><dd>HTML · CSS · JavaScript, num arquivo só</dd>
+        <dt>Motor</dt><dd>Stockfish no navegador (Web Worker)</dd>
+        <dt>Regras</dt><dd>chess.js</dd>
+        <dt>Partidas</dt><dd>API pública do Chess.com</dd>
+        <dt>Onde roda</dt><dd>no Windows, com um servidor local</dd>
+        <dt>Privacidade</dt><dd>tudo no seu computador</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="band reveal">
+    <h2>Cada lance.<br>Uma <span class="grad">lição</span>.</h2>
+    <p>O Lance a Lance é uma solução magaRAW.</p>
+    <a class="btn btn-ghost" href="./#solucoes"><span aria-hidden="true">←</span> Ver todas as soluções</a>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div class="foot-row">
+    <span>© 2026 magaRAW</span>
+    <nav><a href="./">Início</a><a href="orbita.html">Órbita</a><a href="nauticobot.html">NáuticoBot</a><a href="https://www.youtube.com/@maga_raw">YouTube</a><a href="https://www.linkedin.com/in/rafa-magalh%C3%A3es-57591b34a">LinkedIn</a><a href="https://github.com/rafamagsINTL">GitHub</a></nav>
+  </div>
+  <div class="giant" aria-hidden="true">maga<span>RAW</span></div>
+</div></footer>
+</body>
+</html>
