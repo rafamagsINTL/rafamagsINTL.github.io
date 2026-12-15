@@ -159,6 +159,7 @@ section{padding:110px 0}
 .foot-row a:hover{color:var(--text)}
 .giant{margin-top:48px;padding-bottom:.16em;text-align:center;white-space:nowrap;user-select:none;font:700 clamp(4rem,17.5vw,15.5rem)/.78 var(--display);letter-spacing:-.065em;color:transparent;-webkit-text-stroke:1px rgba(167,139,250,.38)}
 .giant span{-webkit-text-stroke:1px rgba(255,122,26,.6)}
+.giant{pointer-events:none} /* o texto gigante não pode cobrir os links do rodapé */
 
 /* ---------- página de produto ---------- */
 .back{display:inline-flex;align-items:center;gap:8px;margin-bottom:34px;color:var(--muted);text-decoration:none;font-size:.92rem;transition:color .2s,gap .25s var(--ease)}
@@ -269,4 +270,7 @@ section.tight{padding:30px 0 90px}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .js .reveal{opacity:1;transform:none}
+  /* a estrela gira mesmo assim (pedido do dono) */
+  .emblem .star{animation-duration:6s,10s!important;animation-iteration-count:infinite!important}
+  .top .mark{animation-duration:8s!important;animation-iteration-count:infinite!important}
 }
