@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Órbita · magaRAW</title>
+<meta name="description" content="Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows. Uma solução magaRAW.">
+<meta name="theme-color" content="#0b0812">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grid"></div><div class="grain"></div></div>
+
+<nav class="top"><div class="wrap">
+  <a class="brand" href="./"><span class="mark">R</span><span>maga<span class="raw">RAW</span></span></a>
+  <div class="nav-links">
+    <a href="./#solucoes">Soluções</a>
+    <a href="./#abordagem">Abordagem</a>
+    <a class="btn btn-ghost" href="https://github.com/rafamagsINTL">GitHub</a>
+  </div>
+</div></nav>
+
+<header class="hero hero-sm"><div class="wrap">
+  <a class="back load" href="./#solucoes">← Todas as soluções</a>
+  <div class="product-head load d1">
+    <div class="ico-tile lg"><svg class="orbit-ico" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6.5" fill="currentColor"/><g class="spin"><circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="2"/><circle cx="24" cy="7" r="4" fill="#ff7a1a"/></g></svg></div>
+    <span class="badge"><span class="live"></span>Em uso</span>
+  </div>
+  <h1 class="display load d2">Órbita</h1>
+  <p class="sub load d3">Seus arquivos em órbita: sempre iguais no Linux, no Windows e no Google Drive, sem você precisar lembrar de nada.</p>
+</div></header>
+
+<section class="tight"><div class="wrap">
+  <div class="diagram reveal">
+    <div class="node">
+      <div class="node-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></div>
+      <b>Linux</b><small>rclone · a cada 5 min</small>
+    </div>
+    <div class="link" aria-hidden="true"><span></span><span></span></div>
+    <div class="node hub">
+      <div class="node-ico"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></div>
+      <b>Google Drive</b><small>ponto central</small>
+    </div>
+    <div class="link" aria-hidden="true"><span></span><span></span></div>
+    <div class="node">
+      <div class="node-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+      <b>Windows</b><small>Drive para Desktop</small>
+    </div>
+  </div>
+</div></section>
+
+<section class="tight"><div class="wrap">
+  <div class="kicker reveal">Recursos</div>
+  <h2 class="title reveal" style="--d:.06s">Feita para você esquecer que ela existe.</h2>
+  <div class="features" style="margin-top:44px">
+    <div class="reveal"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg></div>
+      <h3>Bidirecional</h3><p>Uma mudança feita em qualquer computador chega aos outros.</p>
+    </div></div>
+    <div class="reveal" style="--d:.08s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <h3>Automática</h3><p>Roda sozinha a cada 5 minutos e logo depois que o computador liga.</p>
+    </div></div>
+    <div class="reveal" style="--d:.16s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></div>
+      <h3>Conflitos resolvidos</h3><p>Se o mesmo arquivo mudar nos dois lados, vale a versão mais recente.</p>
+    </div></div>
+    <div class="reveal" style="--d:.24s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="10" x="4" y="11" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+      <h3>Privada</h3><p>Credencial própria e nenhum servidor intermediário no caminho.</p>
+    </div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <div class="kicker reveal">Como funciona</div>
+    <h2 class="title reveal" style="--d:.06s">Três passos, nenhum esforço.</h2>
+    <div class="timeline" style="margin-top:40px">
+      <div class="tl-item reveal"><div class="tl-dot">1</div><div><h3>Você edita</h3><p>Escreve ou altera arquivos normalmente, em qualquer computador.</p></div></div>
+      <div class="tl-item reveal" style="--d:.1s"><div class="tl-dot">2</div><div><h3>A Órbita compara</h3><p>De tempos em tempos, ela compara a pasta local com a pasta na nuvem.</p></div></div>
+      <div class="tl-item reveal" style="--d:.2s"><div class="tl-dot">3</div><div><h3>Tudo se alinha</h3><p>O que mudou de um lado é copiado para o outro, e todos os computadores ficam iguais.</p></div></div>
+    </div>
+  </div>
+  <div class="reveal" style="--d:.15s">
+    <div class="panel">
+      <div class="panel-head"><i></i><i></i><i></i><em>por baixo do capô</em></div>
+      <dl>
+        <dt>Motor</dt><dd>rclone bisync</dd>
+        <dt>Agendamento</dt><dd>timer do systemd · 5 min</dd>
+        <dt>Conflitos</dt><dd>vence a versão mais recente</dd>
+        <dt>Acesso</dt><dd>OAuth próprio, só do dono</dd>
+        <dt>Fora da sincronização</dt><dd>layout de janelas de cada PC</dd>
+      </dl>
+    </div>
+    <p class="credit">Construída sobre o <a href="https://rclone.org">rclone</a>, ferramenta open source de sincronização. Veja a <a href="privacy.html">política de privacidade</a>.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="band reveal">
+    <h2>Um arquivo.<br>Todos os <span class="grad">lugares</span>.</h2>
+    <p>A Órbita é uma solução magaRAW.</p>
+    <a class="btn btn-ghost" href="./#solucoes"><span aria-hidden="true">←</span> Ver todas as soluções</a>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div class="foot-row">
+    <span>© 2026 magaRAW</span>
+    <nav><a href="./">Início</a><a href="privacy.html">Privacidade</a><a href="https://github.com/rafamagsINTL">GitHub</a></nav>
+  </div>
+  <div class="giant" aria-hidden="true">maga<span>RAW</span></div>
+</div></footer>
+</body>
+</html>
