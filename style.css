@@ -43,9 +43,6 @@ a{color:inherit}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
 .brand{display:flex;align-items:center;gap:11px;font:700 1.22rem/1 var(--display);letter-spacing:-.02em;text-decoration:none}
 .mark{width:34px;height:34px;flex:none;filter:drop-shadow(0 0 10px rgba(139,92,246,.6));transition:transform .4s var(--ease)}
-.brand{perspective:240px}
-.top .mark{animation:markspin 8s linear infinite}
-@keyframes markspin{from{rotate:y 0deg}to{rotate:y 360deg}}
 .brand:hover .mark{transform:scale(1.15);filter:drop-shadow(0 0 14px rgba(167,139,250,.9))}
 .raw{color:var(--orange)}
 .nav-links{display:flex;align-items:center;gap:28px}
@@ -79,8 +76,11 @@ a{color:inherit}
 .emblem{position:relative;width:min(400px,78vw);aspect-ratio:1;margin-inline:auto}
 @keyframes spin{to{transform:rotate(360deg)}}
 .emblem{perspective:1100px}
-.emblem .star{position:relative;display:block;width:100%;height:auto;animation:starfloat 6s ease-in-out infinite,star3d 10s linear infinite}
-@keyframes star3d{from{rotate:y 0deg}to{rotate:y 360deg}}
+/* estrela 3D (star3d.js, WebGL); sem WebGL fica a imagem flutuando */
+.emblem .star{position:relative;display:block;width:100%;height:auto;animation:starfloat 6s ease-in-out infinite}
+.star-canvas{position:absolute;inset:-12%;width:124%;height:124%;display:none}
+.emblem.webgl .star{visibility:hidden}
+.emblem.webgl .star-canvas{display:block}
 @keyframes starfloat{50%{transform:translateY(-10px)}}
 .star-glow{position:absolute;inset:28%;border-radius:50%;background:#8b5cf6;filter:blur(50px);opacity:.5;animation:starglow 5s ease-in-out infinite}
 @keyframes starglow{50%{transform:scale(1.2);opacity:.75}}
@@ -267,10 +267,3 @@ section.tight{padding:30px 0 90px}
   .card,.featured{padding:28px}
 }
 
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
-  .js .reveal{opacity:1;transform:none}
-  /* a estrela gira mesmo assim (pedido do dono) */
-  .emblem .star{animation-duration:6s,10s!important;animation-iteration-count:infinite!important}
-  .top .mark{animation-duration:8s!important;animation-iteration-count:infinite!important}
-}
