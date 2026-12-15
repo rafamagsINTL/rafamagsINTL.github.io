@@ -43,6 +43,8 @@ a{color:inherit}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
 .brand{display:flex;align-items:center;gap:11px;font:700 1.22rem/1 var(--display);letter-spacing:-.02em;text-decoration:none}
 .mark{width:34px;height:34px;flex:none;filter:drop-shadow(0 0 10px rgba(139,92,246,.6));transition:transform .4s var(--ease)}
+.top .mark{animation:markspin 12s linear infinite}
+@keyframes markspin{to{rotate:360deg}}
 .brand:hover .mark{transform:scale(1.15);filter:drop-shadow(0 0 14px rgba(167,139,250,.9))}
 .raw{color:var(--orange)}
 .nav-links{display:flex;align-items:center;gap:28px}
