@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NáuticoBot · magaRAW</title>
+<meta name="description" content="NáuticoBot: lê grupos de promoção do Telegram e avisa quando um produto chega ao menor preço. Uma solução magaRAW.">
+<meta name="theme-color" content="#0b0812">
+<link rel="icon" href="favicon.svg?v=4" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=4">
+<script>document.documentElement.classList.add('js')</script>
+<script src="main.js?v=4" defer></script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grid"></div><div class="grain"></div></div>
+
+<nav class="top"><div class="wrap">
+  <a class="brand" href="./"><span class="mark">R</span><span>maga<span class="raw">RAW</span></span></a>
+  <div class="nav-links">
+    <a href="./#solucoes">Soluções</a>
+    <a href="./#abordagem">Abordagem</a>
+    <a class="btn btn-ghost" href="https://github.com/rafamagsINTL">GitHub</a>
+  </div>
+</div></nav>
+
+<header class="hero hero-sm"><div class="wrap">
+  <a class="back load" href="./#solucoes">← Todas as soluções</a>
+  <div class="product-head load d1">
+    <div class="ico-tile lg ping-tile"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/></svg><span class="ping"></span></div>
+    <span class="badge"><span class="live"></span>Em uso</span>
+    <span class="badge muted">Uso por convite</span>
+  </div>
+  <h1 class="display load d2">NáuticoBot</h1>
+  <p class="sub load d3">Lê seus grupos de promoção do Telegram, monta o histórico de preço de cada produto e te avisa quando algo chega ao menor preço.</p>
+</div></header>
+
+<section class="tight"><div class="wrap">
+  <div class="diagram reveal">
+    <div class="node">
+      <div class="node-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></div>
+      <b>Grupos de promoção</b><small>ofertas postadas</small>
+    </div>
+    <div class="link one" aria-hidden="true"><span></span><span></span></div>
+    <div class="node hub">
+      <div class="node-ico"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/></svg></div>
+      <b>NáuticoBot</b><small>lê, entende e compara</small>
+    </div>
+    <div class="link one" aria-hidden="true"><span></span><span></span></div>
+    <div class="node">
+      <div class="node-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/><path d="M3.26 15.33A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.67C19.41 13.96 18 12.5 18 8A6 6 0 0 0 6 8c0 4.5-1.41 5.96-2.74 7.33"/></svg></div>
+      <b>Você</b><small>alerta no menor preço</small>
+    </div>
+  </div>
+</div></section>
+
+<section class="tight"><div class="wrap">
+  <div class="kicker reveal">Recursos</div>
+  <h2 class="title reveal" style="--d:.06s">Só avisa quando vale a pena.</h2>
+  <div class="features" style="margin-top:44px">
+    <div class="reveal"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4Z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></div>
+      <h3>Entende as ofertas</h3><p>Usa o preço "por" e ignora parcelas, frete e cupons. "R5 5600" e "Ryzen 5 5600" viram o mesmo produto.</p>
+    </div></div>
+    <div class="reveal" style="--d:.08s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 17-8.5-8.5-5 5L2 7"/><path d="M16 17h6v-6"/></svg></div>
+      <h3>Menor preço de verdade</h3><p>Compara com o histórico dos últimos dias e só avisa quando o preço é o menor do período.</p>
+    </div></div>
+    <div class="reveal" style="--d:.16s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg></div>
+      <h3>App dentro do Telegram</h3><p>Produtos e preços-alvo são cadastrados num mini app no próprio Telegram. Cada pessoa vê só os seus.</p>
+    </div></div>
+    <div class="reveal" style="--d:.24s"><div class="card feature">
+      <div class="f-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M7 12h10"/><path d="M10 18h4"/></svg></div>
+      <h3>Sem ruído</h3><p>A mesma oferta repostada em vários grupos vira um único alerta, e preços suspeitos chegam marcados.</p>
+    </div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <div class="kicker reveal">Como funciona</div>
+    <h2 class="title reveal" style="--d:.06s">Da oferta ao alerta.</h2>
+    <div class="timeline" style="margin-top:40px">
+      <div class="tl-item reveal"><div class="tl-dot">1</div><div><h3>As ofertas chegam</h3><p>O NáuticoBot acompanha, em tempo real, os grupos de promoção escolhidos.</p></div></div>
+      <div class="tl-item reveal" style="--d:.1s"><div class="tl-dot">2</div><div><h3>Ele entende e registra</h3><p>Reconhece o produto e o preço de cada mensagem e monta uma linha de preço para cada produto.</p></div></div>
+      <div class="tl-item reveal" style="--d:.2s"><div class="tl-dot">3</div><div><h3>Você é avisado</h3><p>Quando um produto seu chega ao menor preço dos últimos dias, o alerta chega no Telegram, com foto e link.</p></div></div>
+    </div>
+  </div>
+  <div class="reveal" style="--d:.15s">
+    <div class="panel">
+      <div class="panel-head"><i></i><i></i><i></i><em>por baixo do capô</em></div>
+      <dl>
+        <dt>Linguagem</dt><dd>Python · Telethon</dd>
+        <dt>Interface</dt><dd>bot + mini app do Telegram</dd>
+        <dt>Painel</dt><dd>navegador, só na rede de casa</dd>
+        <dt>Histórico</dt><dd>ofertas dos últimos 120 dias</dd>
+        <dt>Confiabilidade</dt><dd>religa sozinho se cair · backup diário</dd>
+        <dt>Qualidade</dt><dd>testes automáticos a cada push</dd>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="band reveal">
+    <h2>Menor preço.<br>Na hora <span class="grad">certa</span>.</h2>
+    <p>O NáuticoBot é uma solução magaRAW.</p>
+    <a class="btn btn-ghost" href="./#solucoes"><span aria-hidden="true">←</span> Ver todas as soluções</a>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div class="foot-row">
+    <span>© 2026 magaRAW</span>
+    <nav><a href="./">Início</a><a href="orbita.html">Órbita</a><a href="https://github.com/rafamagsINTL">GitHub</a></nav>
+  </div>
+  <div class="giant" aria-hidden="true">maga<span>RAW</span></div>
+</div></footer>
+</body>
+</html>
