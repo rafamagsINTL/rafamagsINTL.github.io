@@ -148,7 +148,7 @@ section{padding:110px 0}
 /* rodapé */
 .foot{padding:70px 0 0;border-top:1px solid var(--line);overflow:hidden}
 .foot-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;color:var(--muted);font-size:.9rem}
-.foot-row nav{display:flex;gap:24px}
+.foot-row nav{display:flex;flex-wrap:wrap;gap:10px 24px}
 .foot-row a{text-decoration:none;transition:color .2s}
 .foot-row a:hover{color:var(--text)}
 .giant{margin-top:48px;padding-bottom:.16em;text-align:center;white-space:nowrap;user-select:none;font:700 clamp(4rem,17.5vw,15.5rem)/.78 var(--display);letter-spacing:-.065em;color:transparent;-webkit-text-stroke:1px rgba(167,139,250,.38)}
