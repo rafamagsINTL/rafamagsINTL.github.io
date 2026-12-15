@@ -74,14 +74,16 @@ a{color:inherit}
 /* emblema RAW com órbitas */
 .emblem{position:relative;width:min(400px,78vw);aspect-ratio:1;margin-inline:auto}
 @keyframes spin{to{transform:rotate(360deg)}}
-.aperture{display:block;width:100%;height:100%;overflow:visible}
-.aperture text{font-family:var(--display)}
-.ap-rot{transform-box:view-box;transform-origin:200px 200px;animation:spin 40s linear infinite}
-.ap-ticks{transform-box:view-box;transform-origin:200px 200px;animation:spin 70s linear infinite reverse}
-.ap-breathe{transform-box:view-box;transform-origin:200px 200px;animation:aperture 6s ease-in-out infinite}
-@keyframes aperture{50%{transform:scale(1.06)}}
-.ap-glow{filter:blur(26px);transform-box:fill-box;transform-origin:center;animation:glow 5s ease-in-out infinite}
-@keyframes glow{50%{opacity:.85;transform:scale(1.2)}}
+.gem{display:block;width:100%;height:100%;overflow:visible}
+.gem .gem-glow,.gem .gem-shadow{filter:blur(30px)}
+.gem-float{animation:gemfloat 6s ease-in-out infinite}
+@keyframes gemfloat{50%{transform:translateY(-8px)}}
+.gem-glint{animation:glint 5.5s ease-in-out infinite}
+@keyframes glint{0%{transform:translateX(-300px)}45%,100%{transform:translateX(300px)}}
+.gem-spark{transform-box:fill-box;transform-origin:center;animation:twinkle 3.6s ease-in-out infinite}
+@keyframes twinkle{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.35);opacity:.35}}
+.gem-glow{transform-box:fill-box;transform-origin:center;animation:gemglow 6s ease-in-out infinite}
+@keyframes gemglow{50%{transform:scale(1.15);opacity:.65}}
 @keyframes breathe{50%{box-shadow:0 0 120px 0 rgba(139,92,246,.8),inset 0 0 0 1px rgba(255,255,255,.18)}}
 
 /* ---------- faixa rolando ---------- */
