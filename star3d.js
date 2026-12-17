@@ -6,7 +6,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const box = document.querySelector('.emblem');
 const canvas = box && box.querySelector('canvas.star-canvas');
-if (canvas) {
+if (canvas && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   try {
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
