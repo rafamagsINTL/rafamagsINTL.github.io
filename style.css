@@ -1,11 +1,11 @@
-/* magaRAW: ficha técnica. Branco, roxo liso, laranja só no resultado de cada esquema. */
-:root{--papel:#fff;--tinta:#1c1630;--roxo:#4b2bb3;--claro:#f0edf9;--linha:#cfc8e4;--cinza:#5d5770;--sinal:#c94f00;
+/* magaRAW: ficha técnica no escuro. Roxo liso, laranja só no que importa, sem gradiente nem brilho. */
+:root{--papel:#0b0812;--tinta:#ece8f6;--roxo:#7444ec;--claro:#16112a;--linha:#2c2442;--traco:#a99fca;--cinza:#a39cb9;--sinal:#ff7a1a;--link:#c4b5fd;
   --cond:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;--texto:"IBM Plex Sans",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--papel);color:var(--tinta);font:400 17px/1.55 var(--texto)}
 img{display:block;max-width:100%;height:auto}
-a{color:var(--roxo);text-underline-offset:.2em;text-decoration-thickness:1px}
+a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--sinal);outline-offset:3px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 40px}
@@ -23,7 +23,7 @@ h3{font-size:21px;line-height:1.2;font-weight:600;margin-bottom:8px}
 table{width:100%;border-collapse:collapse;font-size:16px}
 td,th{text-align:left;padding:13px 14px 13px 0;vertical-align:top;font-weight:400}
 .indice thead th{font-weight:600;color:var(--cinza);font-size:14px;padding-bottom:8px}
-.indice tbody tr{border-top:2px solid var(--tinta)}
+.indice tbody tr{border-top:2px solid var(--linha)}
 .indice td:first-child a{font:600 25px/1.1 var(--cond);text-decoration:none;white-space:nowrap}
 .indice td:first-child a:hover{text-decoration:underline}
 .dados{align-self:start}
@@ -46,19 +46,19 @@ figcaption{font-size:15px;color:var(--cinza);margin-top:10px}
 
 /* esquema de como funciona */
 .fluxo{display:flex;background:var(--claro);padding:34px 26px;margin-top:36px;align-items:stretch;list-style:none}
-.fluxo .no{flex:1;min-width:0;background:#fff;border:2px solid var(--tinta);padding:13px 14px;font-size:15px;line-height:1.35}
+.fluxo .no{flex:1;min-width:0;background:var(--papel);border:2px solid var(--traco);padding:13px 14px;font-size:15px;line-height:1.35}
 .no b{display:block;font:600 18px/1.2 var(--cond);margin-bottom:4px}
-.fluxo .fim{border-color:var(--sinal);background:var(--sinal);color:#fff}
+.fluxo .fim{border-color:var(--sinal);background:var(--sinal);color:var(--papel)}
 .liga{flex:0 0 58px;position:relative;font-size:13px;text-align:center;color:var(--cinza)}
-.liga::before{content:"";position:absolute;left:0;right:8px;top:50%;border-top:2px solid var(--tinta)}
-.liga::after,.vai-vem i{content:"";position:absolute;right:0;top:calc(50% - 5px);border:6px solid transparent;border-left:9px solid var(--tinta);border-right:0}
+.liga::before{content:"";position:absolute;left:0;right:8px;top:50%;border-top:2px solid var(--traco)}
+.liga::after,.vai-vem i{content:"";position:absolute;right:0;top:calc(50% - 5px);border:6px solid transparent;border-left:9px solid var(--traco);border-right:0}
 .vai-vem::before{left:8px}
-.vai-vem i{right:auto;left:0;border:6px solid transparent;border-right:9px solid var(--tinta);border-left:0}
+.vai-vem i{right:auto;left:0;border:6px solid transparent;border-right:9px solid var(--traco);border-left:0}
 .ultima::before{border-color:var(--sinal)}.ultima::after{border-left-color:var(--sinal)}
 .liga span{position:absolute;left:0;right:8px;bottom:calc(50% + 5px);line-height:1.1}
 
 /* menu da bandeja da Órbita */
-.palco{background:#3a3550;display:grid;place-items:center;padding:40px 12px}
+.palco{background:#241d3a;display:grid;place-items:center;padding:40px 12px}
 .menu{background:#f9f9f9;color:#1b1b1b;border-radius:8px;padding:5px;font:14px/1 "Segoe UI",system-ui,sans-serif;width:262px;max-width:100%;box-shadow:0 8px 20px #0005}
 .menu div{padding:9px 12px;border-radius:4px;display:flex;justify-content:space-between}
 .menu .estado{color:#666;border-bottom:1px solid #0002;border-radius:0;margin-bottom:4px}.menu .sobre{background:#0000000f}
@@ -69,7 +69,7 @@ figcaption{font-size:15px;color:var(--cinza);margin-top:10px}
 .bloco{margin-top:72px}
 .bloco>h2{font-size:32px;line-height:1.1;font-weight:700;margin-bottom:22px}
 .faz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 56px}
-.faz div{border-top:2px solid var(--tinta);padding:16px 0 26px}
+.faz div{border-top:2px solid var(--linha);padding:16px 0 26px}
 .faz dt{font:600 21px/1.2 var(--cond);margin-bottom:6px}.faz dd{margin:0;max-width:46ch}
 .fones{display:grid;grid-template-columns:minmax(0,340px) minmax(0,340px);gap:56px}
 .outros{margin:90px 0 70px;display:flex;gap:12px 40px;flex-wrap:wrap;font:600 23px/1.2 var(--cond)}
@@ -78,12 +78,12 @@ figcaption{font-size:15px;color:var(--cinza);margin-top:10px}
 
 /* de onde vem o nome */
 .nome{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:center;margin-bottom:90px}
-.emblem{position:relative;background:#1c1630;aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
+.emblem{position:relative;background:#120d1f;border:1px solid var(--linha);aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
 .emblem .star{width:74%}.star-canvas{position:absolute;left:4.1%;top:4.1%;width:91.8%;height:91.8%;opacity:0}
 .webgl .star-canvas{opacity:1}.webgl .star{visibility:hidden}
 .nome h2{font-size:32px;margin-bottom:12px}.nome p{max-width:44ch;font-size:19px}
 
-.rodape{border-top:2px solid var(--tinta);padding:26px 0 50px;display:flex;gap:12px 26px;flex-wrap:wrap}
+.rodape{border-top:1px solid var(--linha);padding:26px 0 50px;display:flex;gap:12px 26px;flex-wrap:wrap}
 .rodape span{margin-right:auto}
 
 @media(max-width:820px){
@@ -94,11 +94,13 @@ figcaption{font-size:15px;color:var(--cinza);margin-top:10px}
   .faixa{padding:14px 16px}.faixa h1,.faixa h2,.faixa p{width:100%}.faixa span{margin-left:0;font-size:15px}
   .ficha{margin-bottom:72px}.bloco{margin-top:54px}.nome{gap:24px;margin-bottom:64px}.emblem{width:200px}
   .fluxo{flex-direction:column;padding:20px 16px}.liga{flex:0 0 44px}
-  .liga::before{left:22px;right:auto;top:0;bottom:8px;border-top:0;border-left:2px solid var(--tinta)}
-  .liga::after{left:17px;right:auto;top:auto;bottom:0;border:6px solid transparent;border-top:9px solid var(--tinta);border-bottom:0}
+  .liga::before{left:22px;right:auto;top:0;bottom:8px;border-top:0;border-left:2px solid var(--traco)}
+  .liga::after{left:17px;right:auto;top:auto;bottom:0;border:6px solid transparent;border-top:9px solid var(--traco);border-bottom:0}
   .ultima::before{border-color:var(--sinal)}.ultima::after{border-left-color:transparent;border-top-color:var(--sinal)}
-  .vai-vem::before{top:8px;left:22px}.vai-vem i{left:17px;top:0;border:6px solid transparent;border-bottom:9px solid var(--tinta);border-top:0}
+  .vai-vem::before{top:8px;left:22px}.vai-vem i{left:17px;top:0;border:6px solid transparent;border-bottom:9px solid var(--traco);border-top:0}
   .liga span{left:40px;right:0;bottom:auto;top:13px;text-align:left}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .bloco>.dados{max-width:820px}
+.laranja{color:var(--sinal)}
+figure img{border:1px solid var(--linha)}

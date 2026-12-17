@@ -6,17 +6,21 @@ para rodar sozinhas. Site estático (HTML, CSS e JavaScript), publicado pelo Git
 ## Páginas
 | Arquivo | Página |
 |---|---|
-| `index.html` | Início: uma ficha curta de cada programa |
+| `index.html` | Início: a estrela em caracteres, o nome grande e uma tela de cada programa (PT/EN) |
 | `orbita.html` | Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows |
 | `nauticobot.html` | NáuticoBot: avisa quando um produto dos grupos de promoção chega ao menor preço |
 | `lance-a-lance.html` | Lance a Lance: analisa partidas do Chess.com com o Stockfish no navegador |
 | `privacy.html` | Política de privacidade da Órbita. O Google exige essa página para o login do Google Drive: **não apagar** |
 
 ## Outros arquivos
-- `style.css`: o visual de todas as páginas (regras em `magaRAW/DESIGN.md`, no workspace).
-- `img/`: telas reais dos programas, com dados de exemplo.
-- `star3d.js`: a estrela 3D do bloco "De onde vem o nome" (three.js, de CDN). Sem WebGL, ou com "reduzir
-  movimento" ligado, fica a imagem `star.webp` parada. `star-mark.webp`: a estrela pequena do topo.
+- `novo.css` e os scripts da página inicial: `ascii.js` (a estrela desenhada com caracteres, com a lente do
+  cursor), `rastro.js` (o nome se desmancha em caracteres sob o mouse), `anima.js` (entradas e textos),
+  `rolagem.js` (rolagem suave e ajuste do nome), `cursor.js` (cursor próprio) e `lingua.js` (português/inglês;
+  o inglês fica em `data-en` no HTML). Sem biblioteca. As animações rodam mesmo com "reduzir movimento" ligado
+  no sistema (decisão do dono).
+- `style.css`: o visual das páginas de cada programa e da privacidade (regras em `magaRAW/DESIGN.md`, no workspace).
+- `img/`: telas reais dos programas, com dados de exemplo. `star-mark.webp`: a estrela pequena do topo.
+- `arquivo/`: arquivos fora de uso, guardados sem apagar.
 - `og.jpg`: a prévia que aparece ao compartilhar o link. `favicon-*.png`, `apple-touch-icon.png`: ícones.
 
 ## Ver no computador
@@ -30,5 +34,6 @@ Push na `main`: o GitHub Pages atualiza o site em cerca de 1 minuto. Ao mudar `s
 `?v=N` nos links das páginas; senão o navegador de quem já visitou continua com a versão antiga.
 
 ## Visual
-Ficha técnica: fundo branco, tinta `#1c1630`, roxo liso `#4b2bb3` nas faixas, laranja `#c94f00` só no resultado de
-cada esquema. Fontes IBM Plex Sans Condensed (títulos) e IBM Plex Sans (texto). As três soluções com o mesmo peso.
+Escuro (`#0b0812`), roxo `#7444ec`, laranja `#ff7a1a` nos destaques. Fontes Big Shoulders Display (nome e títulos),
+Instrument Sans (texto) e IBM Plex Mono (detalhes). Pouco texto, telas grandes numa moldura igual. As três soluções
+com o mesmo peso. Referências: noth.in (nome gigante, entradas) e sites com figura em ASCII.

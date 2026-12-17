@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="f2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -11,102 +11,98 @@
 <meta property="og:title" content="magaRAW: programas do Rafael Magalhães">
 <meta property="og:description" content="Três programas que eu fiz para mim: um vigia de preço no Telegram, um revisor de partidas de xadrez e um sincronizador de pastas.">
 <meta property="og:url" content="https://rafamagsintl.github.io/">
-<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg?v=20">
+<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg?v=22">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="magaRAW: três programas que eu fiz para mim">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#4b2bb3">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=20">
-<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=20">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20">
+<meta name="theme-color" content="#0b0812">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=22">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=22">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=22">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=20">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script type="module" src="star3d.js?v=20"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="novo.css?v=22">
 </head>
-<body><div class="wrap">
-<nav class="topo" aria-label="Principal">
-  <a class="marca" href="./"><img src="star-mark.webp?v=20" alt="" width="32" height="32">magaRAW</a>
-  <a class="x" href="https://www.youtube.com/@maga_raw">YouTube</a><a href="https://www.linkedin.com/in/rafa-magalh%C3%A3es-57591b34a">LinkedIn</a><a href="https://github.com/rafamagsINTL">GitHub</a>
-</nav>
-<header class="abre">
-  <div><h1>Três programas que eu fiz para mim</h1>
-  <p>Sou o Rafael Magalhães, estudo Engenharia de Computação no Inatel. Cada ficha abaixo mostra o problema, como o programa resolve e o que tem dentro.</p></div>
-  <table class="indice"><thead><tr><th scope="col">Programa</th><th scope="col">O que faz</th><th scope="col">Onde roda</th></tr></thead><tbody>
-  <tr><td><a href="#nauticobot">NáuticoBot</a></td><td>Avisa quando um produto chega ao menor preço</td><td>Telegram</td></tr>
-  <tr><td><a href="#lance-a-lance">Lance a Lance</a></td><td>Mostra em que lance a partida virou</td><td>Navegador</td></tr>
-  <tr><td><a href="#orbita">Órbita</a></td><td>Mantém pastas iguais com o Google Drive</td><td>Windows e Linux</td></tr></tbody></table>
+<body>
+<header class="barra">
+  <a class="marca" href="./"><img src="star-mark.webp?v=22" alt="" width="26" height="26">magaRAW</a>
+  <nav aria-label="Principal"><a href="#programas" data-en="work">programas</a><a href="#contato" data-en="contact">contato</a><button class="lingua" type="button" aria-label="Mudar o idioma / change language"><span class="pt">PT</span><i></i><span class="en">EN</span></button></nav>
 </header>
-<main>
-<section class="ficha" id="nauticobot">
-<div class="faixa"><h2>NáuticoBot</h2><p>Vigia de preço para grupos do Telegram</p><span>versão 1.2</span></div>
-<ol class="fluxo">
-  <li class="no"><b>Grupos</b>Ofertas chegam em tempo real</li>
-  <li class="liga" aria-hidden="true"></li>
-  <li class="no"><b>Leitura</b>Separa produto, preço e loja</li>
-  <li class="liga" aria-hidden="true"></li>
-  <li class="no"><b>Histórico</b>Compara com os últimos 90 dias</li>
-  <li class="liga ultima"><span>menor preço</span></li>
-  <li class="no fim"><b>Alerta</b>Chega no seu Telegram</li>
-</ol>
-<div class="corpo"><div><h3>O problema</h3><p>Grupo de promoção posta o dia inteiro, e quase nada ali é promoção de verdade. Acompanhar tudo na mão não dá.</p>
-<h3>Como resolve</h3><p>Ele entende que “R5 5600” e “Ryzen 5 5600” são o mesmo produto, ignora parcela, frete e cupom, e junta a mesma oferta repetida em vários grupos num alerta só.</p>
-<p class="mais"><a href="nauticobot.html">Ficha completa do NáuticoBot</a></p></div>
-<div class="duas"><figure><img class="contorno" src="img/nautico-app.webp?v=20" alt="Mini app do NáuticoBot com o gráfico de preço de uma RTX 5060" width="900" height="1216" loading="lazy"><figcaption>O mini app dentro do Telegram, com produtos de exemplo.</figcaption></figure>
-<table class="dados">
-  <tr><th scope="row">Escrito em</th><td>Python</td></tr>
-  <tr><th scope="row">Compara com</th><td>90 dias de ofertas</td></tr>
-  <tr><th scope="row">Roda em</th><td>Um notebook antigo, 24 horas por dia</td></tr>
-  <tr><th scope="row">Acesso</th><td>Por convite</td></tr>
-</table></div></div>
+
+<section class="capa">
+  <canvas class="ascii" aria-hidden="true"></canvas>
+  <p class="quem" data-en="Rafael Magalhães&lt;br&gt;Computer Engineering, Inatel">Rafael Magalhães<br>Engenharia de Computação, Inatel</p>
+  <div class="base">
+    <p class="frase" data-en="Software I built to solve my own problems.">Programas que eu fiz para resolver problemas meus.</p>
+    <h1 class="nome-grande"><span>maga</span><span class="raw">RAW</span></h1>
+  </div>
 </section>
-<section class="ficha" id="lance-a-lance">
-<div class="faixa"><h2>Lance a Lance</h2><p>Revisor de partidas de xadrez</p><span>em teste</span></div>
-<ol class="fluxo">
-  <li class="no"><b>Chess.com</b>Baixa suas partidas públicas</li>
-  <li class="liga" aria-hidden="true"></li>
-  <li class="no"><b>Stockfish</b>Avalia cada posição no navegador</li>
-  <li class="liga" aria-hidden="true"></li>
-  <li class="no"><b>Classificação</b>Do melhor lance ao erro grave</li>
-  <li class="liga ultima"><span>seus erros</span></li>
-  <li class="no fim"><b>Treino</b>Viram exercícios</li>
-</ol>
-<div class="corpo tela"><figure><img src="img/lance-revisao.webp?v=20" alt="Revisão de uma partida no Lance a Lance: tabuleiro, gráfico de avaliação e lances classificados" width="2000" height="1250" loading="lazy"><figcaption>A Partida da Ópera, de Morphy, 1858, revisada pelo programa.</figcaption></figure>
-<div><h3>O problema</h3><p>Saber que perdeu é fácil. Difícil é achar o lance em que a partida virou e não errar igual na próxima.</p>
-<h3>Como resolve</h3><p>Classifica cada lance, marca onde o jogo mudou de lado e transforma os seus erros em exercícios.</p><br>
-<table class="dados">
-  <tr><th scope="row">Escrito em</th><td>JavaScript</td></tr>
-  <tr><th scope="row">Motor</th><td>Stockfish, no próprio navegador</td></tr>
-  <tr><th scope="row">Lê até</th><td>400 partidas recentes</td></tr>
-</table>
-<p class="mais"><a href="lance-a-lance.html">Ficha completa do Lance a Lance</a></p></div></div>
-</section>
-<section class="ficha" id="orbita">
-<div class="faixa"><h2>Órbita</h2><p>Sincronizador de pastas com o Google Drive</p><span>versão 2.0</span></div>
-<ol class="fluxo">
-  <li class="no"><b>Windows</b>Ícone perto do relógio</li>
-  <li class="liga vai-vem"><i></i><span>5 min</span></li>
-  <li class="no fim"><b>Google Drive</b>A cópia que liga os dois</li>
-  <li class="liga vai-vem"><i></i><span>5 min</span></li>
-  <li class="no"><b>Linux</b>Serviço em segundo plano</li>
-</ol>
-<div class="corpo"><div><h3>O problema</h3><p>Uso Windows e Linux e queria as mesmas notas nos dois, sem lembrar de copiar nada.</p>
-<h3>Como resolve</h3><p>Compara os dois lados, leva o que mudou e só aparece quando precisa de você.</p>
-<p class="mais"><a href="orbita.html">Ficha completa da Órbita</a></p></div>
-<div class="duas meio"><figure><div class="palco"><div class="menu" role="img" aria-label="Menu da Órbita: sincronizado há 2 minutos, sincronizar agora, abrir pasta, pausar, iniciar com o Windows, escolher pastas, ver log, encerrar"><div class="estado">Sincronizado há 2 min</div><div class="sobre">Sincronizar agora</div><div>Abrir pasta<span>›</span></div><div>Pausar</div><div>Iniciar com o Windows<span>✓</span></div><div>Escolher pastas…</div><div>Ver log</div><div>Encerrar</div></div></div><figcaption>O menu ao lado do relógio do Windows (reprodução).</figcaption></figure>
-<table class="dados">
-  <tr><th scope="row">Escrito em</th><td>Python, com rclone</td></tr>
-  <tr><th scope="row">Confere a cada</th><td>5 minutos</td></tr>
-  <tr><th scope="row">Conflito</th><td>Guarda as duas versões</td></tr>
-  <tr><th scope="row">Sumiu metade</th><td>Para e avisa</td></tr>
-</table></div></div>
-</section>
-<section class="nome"><div class="emblem" aria-hidden="true"><img class="star" src="star.webp?v=20" alt="" width="480" height="480" loading="lazy"><canvas class="star-canvas"></canvas></div>
-<div><h2>De onde vem o nome</h2><p>RAW é a foto antes da edição. Cada programa começa assim, bruto, resolvendo um problema meu, e vai sendo ajustado enquanto eu uso.</p></div></section>
+
+<main id="programas">
+  <article class="prog esq">
+    <div class="foto painel fones">
+      <span class="rotulo-foto" data-en="01 / Telegram mini app">01 / mini app no Telegram</span>
+      <img src="img/nautico-app.webp" alt="Mini app do NáuticoBot com o gráfico de preço de uma RTX 5060" width="900" height="1216">
+      <img src="img/nautico-busca.webp" alt="Busca por ssd nvme no mini app, com três versões para escolher" width="900" height="1555" loading="lazy">
+    </div>
+    <div class="texto">
+      <h2><a href="nauticobot.html">NáuticoBot</a></h2>
+      <p data-en="Tells you when a product posted in Telegram deal groups hits its lowest price of the last 90 days.">Avisa quando um produto dos grupos de promoção do Telegram chega ao menor preço dos últimos 90 dias.</p>
+      <ul class="tags"><li>python</li><li>telegram</li><li>v1.2</li><li data-en="invite only">por convite</li></ul>
+      <a class="ver" data-en="see the program →" href="nauticobot.html">ver o programa →</a>
+    </div>
+  </article>
+
+  <article class="prog dir">
+    <div class="foto">
+      <span class="rotulo-foto" data-en="02 / game review">02 / revisão de uma partida</span>
+      <img src="img/lance-revisao.webp" alt="Revisão de uma partida no Lance a Lance: tabuleiro, gráfico de avaliação e lances classificados" width="2000" height="1250" loading="lazy">
+    </div>
+    <div class="texto">
+      <h2><a href="lance-a-lance.html">Lance a<br>Lance</a></h2>
+      <p data-en="Shows the move where the game turned and turns your mistakes into puzzles.">Mostra em que lance a partida virou e transforma os seus erros em exercícios.</p>
+      <ul class="tags"><li>javascript</li><li>stockfish</li><li class="vivo" data-en="in testing">em teste</li></ul>
+      <a class="ver" data-en="see the program →" href="lance-a-lance.html">ver o programa →</a>
+    </div>
+  </article>
+
+  <article class="prog esq">
+    <div class="foto painel esquema">
+      <span class="rotulo-foto" data-en="03 / folders stay the same">03 / as pastas ficam iguais</span>
+      <span class="no">Windows</span><span class="seta">⇅ 5 min</span><span class="no centro">Google Drive</span><span class="seta">⇅ 5 min</span><span class="no">Linux</span>
+    </div>
+    <div class="texto">
+      <h2><a href="orbita.html">Órbita</a></h2>
+      <p data-en="Keeps the same folders in sync on Windows, Linux and Google Drive.">Mantém as mesmas pastas iguais no Windows, no Linux e no Google Drive.</p>
+      <ul class="tags"><li>python</li><li>rclone</li><li>v2.0</li></ul>
+      <a class="ver" data-en="see the program →" href="orbita.html">ver o programa →</a>
+    </div>
+  </article>
 </main>
-<footer class="rodape"><span>magaRAW, 2026</span><a href="https://github.com/rafamagsINTL">GitHub</a><a href="https://www.linkedin.com/in/rafa-magalh%C3%A3es-57591b34a">LinkedIn</a><a href="https://www.youtube.com/@maga_raw">YouTube</a><a href="privacy.html">Privacidade</a></footer>
-</div></body>
+
+<section class="origem">
+  <p data-en="RAW is the photo before editing. Every program starts like that, raw, and gets refined while I use it.">RAW é a foto antes da edição. Cada programa começa assim, bruto, e vai sendo ajustado enquanto eu uso.</p>
+</section>
+
+<footer class="rodape" id="contato">
+  <div class="contato">
+    <p class="rotulo" data-en="contact">contato</p>
+    <nav class="links" aria-label="Contato">
+      <a href="https://github.com/rafamagsINTL">GitHub<span class="seta">↗</span></a>
+      <a href="https://www.linkedin.com/in/rafa-magalh%C3%A3es-57591b34a">LinkedIn<span class="seta">↗</span></a>
+      <a href="https://www.youtube.com/@maga_raw">YouTube<span class="seta">↗</span></a>
+    </nav>
+  </div>
+  <p class="fim"><span>magaRAW, 2026</span><a href="privacy.html" data-en="privacy">privacidade</a></p>
+</footer>
+
+<script src="lingua.js?v=22"></script>
+<script src="rolagem.js?v=22"></script>
+<script src="cursor.js?v=22" defer></script>
+<script src="ascii.js?v=22" defer></script>
+<script src="rastro.js?v=22" defer></script>
+<script src="anima.js?v=22" defer></script>
+</body>
 </html>
