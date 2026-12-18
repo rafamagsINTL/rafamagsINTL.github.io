@@ -19,7 +19,9 @@
       porLetra ? `<span class="palavra">${[...p].map(peca).join('')}</span>` : peca(p)).join(' ')).join('<br>');
   };
 
+  let comecou = false;
   const comeca = () => {
+    comecou = true;
     // capa: a frase sobe palavra por palavra assim que a página abre
     const frase = document.querySelector('.frase');
     if (frase) { quebra(frase, false, 45, 150); requestAnimationFrame(() => requestAnimationFrame(() => frase.classList.add('ja'))); }
@@ -43,6 +45,20 @@
       caixa.textContent = nome; a.prepend(caixa); quebra(caixa, true, 28, n * 120);
       vistos.observe(caixa); seta.classList.add('aparece'); seta.style.transitionDelay = `${n * 120 + 300}ms`; vistos.observe(seta);
     });
+    // páginas dos programas: nome letra por letra ao abrir; títulos ao chegar; texto de abertura palavra por palavra;
+    // telas com a mesma cortina da página inicial; o resto sobe em sequência dentro de cada grupo
+    const titulo = document.querySelector('.titulo');
+    if (titulo) { quebra(titulo, true, 38, 150); requestAnimationFrame(() => requestAnimationFrame(() => titulo.classList.add('ja'))); }
+    document.querySelectorAll('.secao h2').forEach((h) => { quebra(h, true, 26); vistos.observe(h); });
+    document.querySelectorAll('.lead').forEach((l) => { quebra(l, false, 30, 200); vistos.observe(l); });
+    document.querySelectorAll('.grupo').forEach((g) => [...g.children].forEach((el, n) => {
+      el.classList.add('aparece'); el.style.transitionDelay = `${n * 90}ms`;
+    }));
+    document.querySelectorAll('.aparece').forEach((el) => { if (!el.closest('.prog')) vistos.observe(el); });
+    const cortina = new IntersectionObserver((es) => es.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('visto'); cortina.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -12% 0px' });
+    document.querySelectorAll('.revela').forEach((el) => cortina.observe(el));
     palavras();
     document.fonts.ready.then(() => setTimeout(posiciona, 50)); // mede depois que o nome já foi quebrado
   };
@@ -66,8 +82,8 @@
 
   // trocar o idioma refaz a frase da capa (já aparecendo) e o texto final
   document.addEventListener('lingua', () => {
-    if (!ps.length) return; // ainda no começo: comeca() cuida
-    const frase = document.querySelector('.frase'); quebra(frase, false, 0); frase.classList.add('ja');
+    if (!comecou) return; // ainda no começo: comeca() cuida
+    document.querySelectorAll('.frase, .lead').forEach((f) => { quebra(f, false, 0); f.classList.add('ja'); });
     palavras();
   });
   // desenho de cada programa logo à direita da primeira linha do nome, centrado nela; se não couber, fica onde o CSS põe

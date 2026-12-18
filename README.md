@@ -18,7 +18,8 @@ para rodar sozinhas. Site estático (HTML, CSS e JavaScript), publicado pelo Git
   `rolagem.js` (rolagem suave e ajuste do nome), `cursor.js` (cursor próprio) e `lingua.js` (português/inglês;
   o inglês fica em `data-en` no HTML). Sem biblioteca. As animações rodam mesmo com "reduzir movimento" ligado
   no sistema (decisão do dono).
-- `style.css`: o visual das páginas de cada programa e da privacidade (regras em `magaRAW/DESIGN.md`, no workspace).
+- `pagina.css`: o que só as páginas de cada programa e a da privacidade têm (carrega depois do `novo.css`). Elas
+  usam os mesmos scripts da inicial, menos a estrela e o rastro. Regras do visual em `magaRAW/DESIGN.md`, no workspace.
 - `img/`: telas reais dos programas, com dados de exemplo. `star-mark.webp`: a estrela pequena do topo.
 - `arquivo/`: arquivos fora de uso, guardados sem apagar.
 - `og.jpg`: a prévia que aparece ao compartilhar o link. `favicon-*.png`, `apple-touch-icon.png`: ícones.
@@ -30,10 +31,10 @@ python -m http.server 8770
 e abra http://localhost:8770.
 
 ## Publicar
-Push na `main`: o GitHub Pages atualiza o site em cerca de 1 minuto. Ao mudar `style.css` ou um `.js`, aumente o
+Push na `main`: o GitHub Pages atualiza o site em cerca de 1 minuto. Ao mudar um `.css` ou um `.js`, aumente o
 `?v=N` nos links das páginas; senão o navegador de quem já visitou continua com a versão antiga.
 
 ## Visual
-Escuro (`#0b0812`), roxo `#7444ec`, laranja `#ff7a1a` nos destaques. Fontes Big Shoulders Display (nome e títulos),
+Escuro (`#0b0812`), roxo `#7444ec`, laranja `#ff7a1a` nos destaques. Fontes Archivo larga (nome e títulos),
 Instrument Sans (texto) e IBM Plex Mono (detalhes). Pouco texto, telas grandes numa moldura igual. As três soluções
-com o mesmo peso. Referências: noth.in (nome gigante, entradas) e sites com figura em ASCII.
+com o mesmo peso e o mesmo tipo de selo laranja de estado (por convite, em teste, em uso); versão só na página de cada uma. Referências: noth.in (nome gigante, entradas) e sites com figura em ASCII.

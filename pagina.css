@@ -1,0 +1,99 @@
+/* páginas de cada programa e da privacidade: o mesmo visual da página inicial (carrega depois do novo.css) */
+.pagina main{display:block;padding:0 clamp(18px,3vw,40px)}
+.grade{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 clamp(16px,2vw,32px)}
+
+/* abertura: volta, nome grande com o desenho ao lado, linha com o subtítulo e as etiquetas */
+.abertura{padding-top:clamp(110px,12vw,180px)}
+.volta{grid-column:1/-1;justify-self:start;margin-bottom:clamp(40px,6vw,96px);font:500 13px/1 var(--mono);color:var(--apagado);transition:color .2s}
+.volta:hover{color:var(--laranja)}
+.cabeca{--t:clamp(52px,9vw,170px);--dh:clamp(64px,7.4vw,136px);grid-column:1/-1;display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px clamp(18px,2.6vw,44px)}
+.titulo{font:900 var(--t)/.9 var(--largo);font-stretch:125%;letter-spacing:-.035em;padding-bottom:.08em;margin-left:-.04em}
+.titulo .sobe{clip-path:inset(-60% -10% -4% -10%)}
+.titulo.menor{font-size:clamp(44px,6.4vw,120px)}
+.cabeca .desenho{position:static;display:block;height:var(--dh);width:auto;margin:calc((var(--t)*.9 - var(--dh))/2) 0 0;flex:none} /* centrado na 1ª linha do nome */
+.linha-info{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px 24px;
+  margin-top:clamp(20px,2.4vw,36px);padding-top:18px;border-top:1px solid var(--linha)}
+.sub{font:400 14px/1.4 var(--mono);color:var(--apagado)}
+.linha-info .tags{margin-top:0}
+
+/* texto de abertura grande, palavra por palavra */
+.lead{grid-column:2/11;margin-top:clamp(90px,10vw,170px);font:500 clamp(26px,3.1vw,48px)/1.16 var(--sans);letter-spacing:-.012em;max-width:27ch}
+
+/* telas na mesma moldura da página inicial, com a mesma cortina de cima para baixo */
+.telas{margin-top:clamp(100px,12vw,200px);row-gap:clamp(70px,9vw,150px);align-items:start}
+.quadro{position:relative;overflow:hidden;background:var(--painel);border:1px solid var(--linha);padding:46px 22px 22px}
+.quadro img{filter:saturate(.75);border:1px solid var(--linha)}
+.larga1{grid-column:1/10}.larga2{grid-column:4/13}
+.fone1{grid-column:3/7}.fone2{grid-column:7/11;margin-top:clamp(90px,14vw,260px)}
+.fone1 .quadro,.fone2 .quadro{padding:56px 13% 34px}
+.fone1 img,.fone2 img{border-radius:10px;border:0}
+/* a cortina vai na moldura de dentro; a de fora fica inteira para o navegador saber quando ela entra na tela */
+.js .revela .quadro{clip-path:inset(0 0 100% 0);transform:translateY(-70px)}
+.js .revela .quadro>*:not(.rotulo-foto){transform:scale(1.18);transform-origin:50% 0}
+.js .revela.visto .quadro{clip-path:inset(0 0 0 0);transform:none;transition:clip-path 1.25s cubic-bezier(.77,0,.18,1),transform 1.25s cubic-bezier(.77,0,.18,1)}
+.js .revela.visto .quadro>*:not(.rotulo-foto){transform:none;transition:transform 1.8s cubic-bezier(.16,1,.3,1) .1s}
+
+/* Órbita: o menu da bandeja e o texto ao lado */
+.bandeja{grid-column:2/7}.bandeja .quadro{display:flex;justify-content:center;padding:64px 22px 52px}
+.lado{grid-column:8/12;align-self:center}
+.lado h3{font:500 clamp(22px,2vw,30px)/1.15 var(--sans);letter-spacing:-.01em;margin-bottom:10px}
+.lado p{color:var(--apagado);max-width:34ch}
+.lado p+h3{margin-top:clamp(28px,3vw,44px)}
+
+/* seções: título largo e o conteúdo em linhas finas */
+.secao{margin-top:clamp(140px,15vw,250px)}
+.secao h2{grid-column:1/-1;margin-bottom:clamp(36px,4.4vw,70px);font:800 clamp(34px,4.2vw,68px)/.95 var(--largo);font-stretch:125%;letter-spacing:-.03em}
+.secao h2 .sobe{clip-path:inset(-60% -10% -4% -10%)}
+
+/* como funciona: etapas lado a lado; a última, laranja */
+.fluxo{grid-column:1/-1;list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:clamp(16px,2vw,32px)}
+.fluxo li{border-top:1px solid var(--apagado);padding-top:16px}
+.fluxo i{display:block;margin-bottom:clamp(26px,3vw,46px);font:400 12px/1.3 var(--mono);font-style:normal;color:var(--apagado)}
+.fluxo b{display:block;margin-bottom:10px;font:800 clamp(21px,1.9vw,30px)/1.05 var(--largo);font-stretch:125%;letter-spacing:-.02em}
+.fluxo span{display:block;color:var(--apagado);font-size:16px;max-width:24ch}
+.fluxo .chega{border-color:var(--laranja)}.fluxo .chega b,.fluxo .chega i{color:var(--laranja)}
+
+/* o que faz: em duas colunas, sem número (regra do DESIGN.md: nada de passos 01, 02, 03) */
+.faz{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,4.6vw,72px) clamp(16px,2vw,32px)}
+.faz>div{border-top:1px solid var(--linha);padding-top:20px}
+.faz dt{font:500 clamp(22px,2vw,30px)/1.15 var(--sans);letter-spacing:-.01em;margin-bottom:10px}
+.faz dd{color:var(--apagado);max-width:38ch}
+
+/* ficha: o que tem dentro */
+.ficha{grid-column:1/-1;border-bottom:1px solid var(--linha)}
+.ficha>div{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 clamp(16px,2vw,32px);border-top:1px solid var(--linha);padding:17px 0}
+.ficha dt{grid-column:1/4;font:400 13px/1.9 var(--mono);color:var(--apagado)}
+.ficha dd{grid-column:4/-1;font-size:clamp(18px,1.5vw,22px)}
+.mais{grid-column:1/-1;margin-top:26px;font:400 13px/1.6 var(--mono);color:var(--apagado)}
+.mais a{color:var(--texto);border-bottom:1px solid var(--apagado)}.mais a:hover{color:var(--laranja);border-color:var(--laranja)}
+
+/* veja também: os outros dois programas, no mesmo tipo dos links do rodapé */
+.outros{margin-top:clamp(150px,16vw,260px);padding-bottom:clamp(60px,7vw,110px);display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
+.outros .links{font-size:clamp(34px,4.2vw,68px)}
+.outros .links .seta{vertical-align:.15em}
+
+/* privacidade: texto corrido */
+.corrido{grid-column:2/10;margin-top:clamp(90px,10vw,160px)}
+.corrido h2{font:500 clamp(22px,2vw,30px)/1.15 var(--sans);letter-spacing:-.01em;margin:clamp(36px,4vw,56px) 0 10px}
+.corrido p{color:var(--apagado);max-width:52ch}
+.corrido p:first-child{color:var(--texto);font-size:clamp(22px,2.2vw,32px);line-height:1.25;max-width:34ch}
+.corrido a{color:var(--texto);border-bottom:1px solid var(--apagado)}.corrido a:hover{color:var(--laranja);border-color:var(--laranja)}
+.corrido .mais{margin-top:clamp(40px,5vw,70px)}
+
+@media(max-width:820px){
+  .lead,.corrido,.bandeja,.lado{grid-column:1/-1}
+  .larga1,.larga2{grid-column:1/-1}
+  .fone1{grid-column:1/7}.fone2{grid-column:7/13;margin-top:70px}
+  .fone1 .quadro,.fone2 .quadro{padding:70px 8% 20px}
+  .quadro .rotulo-foto{right:14px;left:14px;line-height:1.35}
+  .lado{margin-top:40px}
+  .fluxo{grid-auto-flow:row;grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:36px}
+  .faz{grid-template-columns:minmax(0,1fr)}
+  .ficha dt{grid-column:1/5}.ficha dd{grid-column:5/-1}
+}
+@media(max-width:520px){
+  .cabeca{--t:clamp(40px,12.4vw,52px)}
+  .fluxo{grid-template-columns:minmax(0,1fr)}
+  .fluxo i{margin-bottom:14px}
+  .ficha>div{display:block}.ficha dt{margin-bottom:4px}
+}

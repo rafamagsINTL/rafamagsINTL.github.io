@@ -11,59 +11,104 @@
 <meta property="og:title" content="NáuticoBot · magaRAW">
 <meta property="og:description" content="NáuticoBot: lê grupos de promoção do Telegram e avisa quando um produto chega ao menor preço.">
 <meta property="og:url" content="https://rafamagsintl.github.io/nauticobot.html">
-<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg?v=21">
+<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg?v=22">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="magaRAW: três programas que eu fiz para mim">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0812">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=21">
-<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=21">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=21">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=22">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=22">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=22">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=24">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="novo.css?v=25">
+<link rel="stylesheet" href="pagina.css?v=25">
 </head>
-<body><div class="wrap">
-<nav class="topo" aria-label="Principal">
-  <a class="marca" href="./"><img src="star-mark.webp?v=21" alt="" width="32" height="32">magaRAW</a>
-  <a class="x" href="https://www.youtube.com/@maga_raw">YouTube</a><a href="https://www.linkedin.com/in/rafael-magalhaes8/">LinkedIn</a><a href="https://github.com/rafamagsINTL">GitHub</a>
-</nav>
+<body class="pagina">
+<header class="barra">
+  <a class="marca" href="./"><img src="star-mark.webp?v=22" alt="" width="26" height="26">magaRAW</a>
+  <nav aria-label="Principal"><a href="./#programas" data-en="work">programas</a><a href="#contato" data-en="contact">contato</a><button class="lingua" type="button" aria-label="Mudar o idioma / change language"><span class="pt">PT</span><i></i><span class="en">EN</span></button></nav>
+</header>
 <main>
-<a class="volta" href="./">Todos os programas</a>
-<div class="faixa"><h1>NáuticoBot</h1><p>Vigia de preço para grupos do Telegram</p><span>versão 1.2, por convite</span></div>
-<p class="lead">Lê os grupos de promoção do Telegram, monta o histórico de preço de cada produto e avisa quando algo que você quer chega ao menor preço dos últimos 90 dias.</p>
-<ol class="fluxo">
-  <li class="no"><b>Grupos</b>Ofertas chegam em tempo real</li>
-  <li class="liga" aria-hidden="true"></li>
-  <li class="no"><b>Leitura</b>Separa produto, preço e loja</li>
-  <li class="liga" aria-hidden="true"></li>
-  <li class="no"><b>Histórico</b>Compara com os últimos 90 dias</li>
-  <li class="liga ultima"><span>menor preço</span></li>
-  <li class="no fim"><b>Alerta</b>Chega no seu Telegram</li>
-</ol>
-<section class="bloco"><div class="fones"><figure><img class="contorno" src="img/nautico-app.webp?v=21" alt="Mini app do NáuticoBot com o gráfico de preço de uma RTX 5060" width="900" height="1216" loading="lazy"><figcaption>O mini app dentro do Telegram, com produtos de exemplo.</figcaption></figure>
-<figure><img class="contorno" src="img/nautico-busca.webp?v=21" alt="Busca por ssd nvme no mini app, com três versões para escolher" width="900" height="1555" loading="lazy"><figcaption>Na busca, cada versão tem o próprio histórico.</figcaption></figure></div></section>
-<section class="bloco"><h2>O que ele faz</h2>
-<dl class="faz">
-  <div><dt>Entende as ofertas</dt><dd>Usa o preço “por” e ignora parcelas, frete e cupons. “R5 5600” e “Ryzen 5 5600” viram o mesmo produto.</dd></div>
-  <div><dt>Só avisa no menor preço</dt><dd>Compara com o histórico de ofertas e fica quieto quando a promoção é a de sempre. Se preferir, você define o valor.</dd></div>
-  <div><dt>Mora no Telegram</dt><dd>Os produtos são cadastrados num mini app dentro do próprio Telegram. Cada pessoa vê só os seus.</dd></div>
-  <div><dt>Não repete</dt><dd>A mesma oferta postada em vários grupos vira um alerta só, e preço suspeito chega marcado.</dd></div>
-</dl></section>
-<section class="bloco"><h2>O que tem dentro</h2>
-<table class="dados">
-  <tr><th scope="row">Linguagem</th><td>Python, com Telethon</td></tr>
-  <tr><th scope="row">Interface</th><td>Bot e mini app do Telegram</td></tr>
-  <tr><th scope="row">Cálculo</th><td>Menor preço em 90 dias; guarda 120</td></tr>
-  <tr><th scope="row">Onde roda</th><td>Container num notebook antigo, 24 horas por dia</td></tr>
-  <tr><th scope="row">Se cair</th><td>Religa sozinho; backup todo dia</td></tr>
-  <tr><th scope="row">Testes</th><td>Automáticos a cada mudança no código</td></tr>
-</table></section>
-<nav class="outros" aria-label="Outros programas"><span>Veja também</span><a href="lance-a-lance.html">Lance a Lance</a><a href="orbita.html">Órbita</a></nav>
+  <section class="abertura grade">
+    <a class="volta" href="./#programas" data-en="← all programs">← todos os programas</a>
+    <div class="cabeca"><h1 class="titulo">NáuticoBot</h1>
+      <svg class="desenho" viewBox="0 0 160 110" aria-hidden="true">
+        <path d="M8 98H152" stroke="#2c2442" stroke-width="1.5"/>
+        <path class="limite" d="M8 72H152" stroke="#ff7a1a" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="4 5"/>
+        <path class="preco" d="M8 40 L24 34 L38 46 L52 30 L66 44 L80 38 L94 56 L108 50 L122 80 L136 66 L152 70" fill="none" stroke="#b9a8f5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle class="aviso-halo" cx="122" cy="80" r="6" fill="#ff7a1a"/>
+        <circle class="aviso" cx="122" cy="80" r="6" fill="#ff7a1a"/>
+      </svg></div>
+    <div class="linha-info"><p class="sub" data-en="Price watcher for Telegram groups">Vigia de preço para grupos do Telegram</p><ul class="tags"><li>python</li><li>telegram</li><li class="vivo" data-en="invite only">por convite</li></ul></div>
+  </section>
+
+  <section class="grade"><p class="lead" data-en="It reads Telegram deal groups, builds a price history for every product and tells you when something you want hits its lowest price of the last 90 days.">Lê os grupos de promoção do Telegram, monta o histórico de preço de cada produto e avisa quando algo que você quer chega ao menor preço dos últimos 90 dias.</p></section>
+
+  <section class="telas grade">
+    <figure class="revela fone1"><div class="quadro"><span class="rotulo-foto" data-en="01 / the mini app, with sample products">01 / o mini app, com produtos de exemplo</span><img src="img/nautico-app.webp" alt="Mini app do NáuticoBot com o gráfico de preço de uma RTX 5060" width="900" height="1216"></div></figure>
+    <figure class="revela fone2"><div class="quadro"><span class="rotulo-foto" data-en="02 / every version has its own history">02 / cada versão tem o próprio histórico</span><img src="img/nautico-busca.webp" alt="Busca por ssd nvme no mini app, com três versões para escolher" width="900" height="1555" loading="lazy"></div></figure>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="How it works">Como funciona</h2>
+    <ol class="fluxo grupo">
+      <li><i data-en="→">→</i><b data-en="Groups">Grupos</b><span data-en="Deals arrive in real time">As ofertas chegam em tempo real</span></li>
+      <li><i data-en="→">→</i><b data-en="Reading">Leitura</b><span data-en="Splits product, price and store">Separa produto, preço e loja</span></li>
+      <li><i data-en="→">→</i><b data-en="History">Histórico</b><span data-en="Compares with the last 90 days">Compara com os últimos 90 dias</span></li>
+      <li class="chega"><i data-en="only at the lowest price">só no menor preço</i><b data-en="Alert">Alerta</b><span data-en="Lands in your Telegram">Chega no seu Telegram</span></li>
+    </ol>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="What it does">O que ele faz</h2>
+    <dl class="faz grupo">
+      <div><dt data-en="Understands the deals">Entende as ofertas</dt><dd data-en="Uses the final price and ignores installments, shipping and coupons. “R5 5600” and “Ryzen 5 5600” become the same product.">Usa o preço “por” e ignora parcelas, frete e cupons. “R5 5600” e “Ryzen 5 5600” viram o mesmo produto.</dd></div>
+      <div><dt data-en="Only alerts at the lowest price">Só avisa no menor preço</dt><dd data-en="Compares with the deal history and stays quiet when the sale is the usual one. If you prefer, you set the price.">Compara com o histórico de ofertas e fica quieto quando a promoção é a de sempre. Se preferir, você define o valor.</dd></div>
+      <div><dt data-en="Lives in Telegram">Mora no Telegram</dt><dd data-en="Products are added in a mini app inside Telegram itself. Each person sees only their own.">Os produtos são cadastrados num mini app dentro do próprio Telegram. Cada pessoa vê só os seus.</dd></div>
+      <div><dt data-en="No repeats">Não repete</dt><dd data-en="The same deal posted in several groups becomes a single alert, and a suspicious price arrives flagged.">A mesma oferta postada em vários grupos vira um alerta só, e preço suspeito chega marcado.</dd></div>
+    </dl>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="What’s inside">O que tem dentro</h2>
+    <dl class="ficha grupo">
+      <div><dt data-en="Status">Estado</dt><dd data-en="Version 1.2, invite only">Versão 1.2, por convite</dd></div>
+      <div><dt data-en="Language">Linguagem</dt><dd data-en="Python, with Telethon">Python, com Telethon</dd></div>
+      <div><dt data-en="Interface">Interface</dt><dd data-en="Telegram bot and mini app">Bot e mini app do Telegram</dd></div>
+      <div><dt data-en="Math">Cálculo</dt><dd data-en="Lowest price in 90 days; keeps 120">Menor preço em 90 dias; guarda 120</dd></div>
+      <div><dt data-en="Where it runs">Onde roda</dt><dd data-en="A container on an old laptop, 24 hours a day">Container num notebook antigo, 24 horas por dia</dd></div>
+      <div><dt data-en="If it goes down">Se cair</dt><dd data-en="Restarts by itself; daily backup">Religa sozinho; backup todo dia</dd></div>
+      <div><dt data-en="Tests">Testes</dt><dd data-en="Automatic on every code change">Automáticos a cada mudança no código</dd></div>
+    </dl>
+  </section>
+
+  <nav class="outros" aria-label="Outros programas">
+    <p class="rotulo" data-en="see also">veja também</p>
+    <div class="links">
+      <a href="lance-a-lance.html">Lance a Lance<span class="seta">→</span></a>
+      <a href="orbita.html">Órbita<span class="seta">→</span></a>
+    </div>
+  </nav>
 </main>
-<footer class="rodape"><span>magaRAW, 2026</span><a href="https://github.com/rafamagsINTL">GitHub</a><a href="https://www.linkedin.com/in/rafael-magalhaes8/">LinkedIn</a><a href="https://www.youtube.com/@maga_raw">YouTube</a><a href="privacy.html">Privacidade</a></footer>
-</div><script>addEventListener('dragstart',(e)=>e.preventDefault())</script>
+
+<footer class="rodape" id="contato">
+  <div class="contato">
+    <p class="rotulo" data-en="contact">contato</p>
+    <nav class="links" aria-label="Contato">
+      <a href="https://github.com/rafamagsINTL">GitHub<span class="seta">↗</span></a>
+      <a href="https://www.linkedin.com/in/rafael-magalhaes8/">LinkedIn<span class="seta">↗</span></a>
+      <a href="https://www.youtube.com/@maga_raw">YouTube<span class="seta">↗</span></a>
+    </nav>
+  </div>
+  <p class="fim"><span>magaRAW, 2026</span><a href="privacy.html" data-en="privacy">privacidade</a></p>
+</footer>
+
+<script src="lingua.js?v=25"></script>
+<script src="rolagem.js?v=25"></script>
+<script src="cursor.js?v=25" defer></script>
+<script src="anima.js?v=25" defer></script>
 </body>
 </html>

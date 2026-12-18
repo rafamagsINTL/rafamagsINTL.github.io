@@ -4,66 +4,116 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Órbita · magaRAW</title>
-<meta name="description" content="Órbita: mantém pastas iguais no Windows, no Linux e no Google Drive.">
+<meta name="description" content="Órbita: mantém as mesmas pastas iguais no Windows, no Linux e no Google Drive.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="magaRAW">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Órbita · magaRAW">
-<meta property="og:description" content="Órbita: mantém pastas iguais no Windows, no Linux e no Google Drive.">
+<meta property="og:description" content="Órbita: mantém as mesmas pastas iguais no Windows, no Linux e no Google Drive.">
 <meta property="og:url" content="https://rafamagsintl.github.io/orbita.html">
-<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg?v=21">
+<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg?v=22">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="magaRAW: três programas que eu fiz para mim">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0812">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=21">
-<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=21">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=21">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=22">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=22">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=22">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=24">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="novo.css?v=25">
+<link rel="stylesheet" href="pagina.css?v=25">
 </head>
-<body><div class="wrap">
-<nav class="topo" aria-label="Principal">
-  <a class="marca" href="./"><img src="star-mark.webp?v=21" alt="" width="32" height="32">magaRAW</a>
-  <a class="x" href="https://www.youtube.com/@maga_raw">YouTube</a><a href="https://www.linkedin.com/in/rafael-magalhaes8/">LinkedIn</a><a href="https://github.com/rafamagsINTL">GitHub</a>
-</nav>
+<body class="pagina">
+<header class="barra">
+  <a class="marca" href="./"><img src="star-mark.webp?v=22" alt="" width="26" height="26">magaRAW</a>
+  <nav aria-label="Principal"><a href="./#programas" data-en="work">programas</a><a href="#contato" data-en="contact">contato</a><button class="lingua" type="button" aria-label="Mudar o idioma / change language"><span class="pt">PT</span><i></i><span class="en">EN</span></button></nav>
+</header>
 <main>
-<a class="volta" href="./">Todos os programas</a>
-<div class="faixa"><h1>Órbita</h1><p>Sincronizador de pastas com o Google Drive</p><span>versão 2.0</span></div>
-<p class="lead">Mantém as mesmas pastas iguais no Windows, no Linux e no Google Drive. Você edita em qualquer computador, e a cada 5 minutos ela leva o que mudou para os outros.</p>
-<ol class="fluxo">
-  <li class="no"><b>Windows</b>Ícone perto do relógio</li>
-  <li class="liga vai-vem"><i></i><span>5 min</span></li>
-  <li class="no fim"><b>Google Drive</b>A cópia que liga os dois</li>
-  <li class="liga vai-vem"><i></i><span>5 min</span></li>
-  <li class="no"><b>Linux</b>Serviço em segundo plano</li>
-</ol>
-<section class="bloco"><div class="corpo" style="padding-top:0"><figure><div class="palco"><div class="menu" role="img" aria-label="Menu da Órbita: sincronizado há 2 minutos, sincronizar agora, abrir pasta, pausar, iniciar com o Windows, escolher pastas, ver log, encerrar"><div class="estado">Sincronizado há 2 min</div><div class="sobre">Sincronizar agora</div><div>Abrir pasta<span>›</span></div><div>Pausar</div><div>Iniciar com o Windows<span>✓</span></div><div>Escolher pastas…</div><div>Ver log</div><div>Encerrar</div></div></div><figcaption>O menu ao lado do relógio do Windows (reprodução).</figcaption></figure><div><h3>No Windows</h3><p>Um ícone perto do relógio: sincronizar agora, pausar, abrir as pastas e ligar junto com o sistema.</p><h3>No Linux</h3><p>Um serviço em segundo plano, sem ícone. Ela só aparece para avisar quando algo precisa de você.</p></div></div></section>
-<section class="bloco"><h2>O que ela faz</h2>
-<dl class="faz">
-  <div><dt>Vai e volta</dt><dd>Uma mudança feita em qualquer computador chega aos outros.</dd></div>
-  <div><dt>Não perde nada no conflito</dt><dd>Se o mesmo arquivo mudar dos dois lados, a versão mais recente fica e a outra é guardada ao lado.</dd></div>
-  <div><dt>Desconfia de sumiço</dt><dd>Se mais da metade dos arquivos some de uma vez, ela para e avisa, em vez de apagar do outro lado.</dd></div>
-  <div><dt>Encerra de verdade</dt><dd>Encerrar fecha tudo: nenhuma sincronização fica rodando escondida.</dd></div>
-  <div><dt>Serve para qualquer pasta</dt><dd>As notas do Obsidian, a faculdade, o que você quiser. A lista fica num arquivo simples.</dd></div>
-  <div><dt>Sem ninguém no meio</dt><dd>Os arquivos vão direto do computador para o Google Drive, sem servidor intermediário.</dd></div>
-</dl></section>
-<section class="bloco"><h2>O que tem dentro</h2>
-<table class="dados">
-  <tr><th scope="row">Motor</th><td>rclone bisync</td></tr>
-  <tr><th scope="row">Linguagem</th><td>Python</td></tr>
-  <tr><th scope="row">Intervalo</th><td>5 minutos</td></tr>
-  <tr><th scope="row">Conflitos</th><td>A outra versão vira nota.conflito1.md</td></tr>
-  <tr><th scope="row">No Linux</th><td>Serviço do systemd</td></tr>
-  <tr><th scope="row">Fica de fora</th><td>Layout de janelas de cada computador</td></tr>
-</table>
-<p class="mais">Construída sobre o <a href="https://rclone.org">rclone</a>, ferramenta de código aberto. Veja a <a href="privacy.html">política de privacidade</a>.</p></section>
-<nav class="outros" aria-label="Outros programas"><span>Veja também</span><a href="nauticobot.html">NáuticoBot</a><a href="lance-a-lance.html">Lance a Lance</a></nav>
+  <section class="abertura grade">
+    <a class="volta" href="./#programas" data-en="← all programs">← todos os programas</a>
+    <div class="cabeca"><h1 class="titulo">Órbita</h1>
+      <svg class="desenho" viewBox="0 0 150 110" aria-hidden="true">
+        <g transform="rotate(-18 75 55)">
+          <ellipse cx="75" cy="55" rx="58" ry="20" fill="none" stroke="#b9a8f5" stroke-opacity=".5" stroke-width="2"/>
+          <path id="trajeto" d="M133 55A58 20 0 1 1 17 55A58 20 0 1 1 133 55" fill="none"/>
+          <circle cx="75" cy="55" r="17" fill="#b9a8f5"/>
+          <path d="M75 38A17 17 0 0 1 75 72A30 17 0 0 0 75 38" fill="#7444ec" opacity=".45"/>
+          <g class="lua"><circle class="aviso-halo" r="5" fill="#ff7a1a"/><circle class="aviso" r="5" fill="#ff7a1a"/>
+            <animateMotion dur="6s" repeatCount="indefinite" rotate="0"><mpath href="#trajeto"/></animateMotion></g>
+        </g>
+      </svg></div>
+    <div class="linha-info"><p class="sub" data-en="Folder sync with Google Drive">Sincronizador de pastas com o Google Drive</p><ul class="tags"><li>python</li><li>rclone</li><li class="vivo" data-en="in use">em uso</li></ul></div>
+  </section>
+
+  <section class="grade"><p class="lead" data-en="It keeps the same folders in sync on Windows, Linux and Google Drive. Edit on any computer, and every 5 minutes it carries the changes to the others.">Mantém as mesmas pastas iguais no Windows, no Linux e no Google Drive. Você edita em qualquer computador, e a cada 5 minutos ela leva o que mudou para os outros.</p></section>
+
+  <section class="telas grade">
+    <figure class="revela bandeja"><div class="quadro"><span class="rotulo-foto" data-en="01 / the menu by the Windows clock (replica)">01 / o menu ao lado do relógio (reprodução)</span><div class="menu" role="img" aria-label="Menu da Órbita: sincronizado há 2 minutos, sincronizar agora, abrir pasta, pausar, iniciar com o Windows, escolher pastas, ver log, encerrar"><div class="estado">Sincronizado há 2 min</div><div class="sobre">Sincronizar agora</div><div>Abrir pasta<span>›</span></div><div>Pausar</div><div>Iniciar com o Windows<span>✓</span></div><div>Escolher pastas…</div><div>Ver log</div><div>Encerrar</div></div></div></figure>
+    <div class="lado grupo"><h3 data-en="On Windows">No Windows</h3><p data-en="An icon by the clock: sync now, pause, open the folders and start with the system.">Um ícone perto do relógio: sincronizar agora, pausar, abrir as pastas e ligar junto com o sistema.</p><h3 data-en="On Linux">No Linux</h3><p data-en="A background service, no icon. It only shows up when something needs you.">Um serviço em segundo plano, sem ícone. Ela só aparece para avisar quando algo precisa de você.</p></div>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="How it works">Como funciona</h2>
+    <ol class="fluxo grupo">
+      <li><i data-en="⇅ every 5 min">⇅ a cada 5 min</i><b data-en="Windows">Windows</b><span data-en="Icon by the clock">Ícone perto do relógio</span></li>
+      <li class="chega"><i data-en="in the middle">no meio</i><b data-en="Google Drive">Google Drive</b><span data-en="The copy that links both">A cópia que liga os dois</span></li>
+      <li><i data-en="⇅ every 5 min">⇅ a cada 5 min</i><b data-en="Linux">Linux</b><span data-en="Background service">Serviço em segundo plano</span></li>
+    </ol>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="What it does">O que ela faz</h2>
+    <dl class="faz grupo">
+      <div><dt data-en="Both ways">Vai e volta</dt><dd data-en="A change made on any computer reaches the others.">Uma mudança feita em qualquer computador chega aos outros.</dd></div>
+      <div><dt data-en="Nothing lost in a conflict">Não perde nada no conflito</dt><dd data-en="If the same file changes on both sides, the newest version stays and the other is kept next to it.">Se o mesmo arquivo mudar dos dois lados, a versão mais recente fica e a outra é guardada ao lado.</dd></div>
+      <div><dt data-en="Suspicious of vanishing files">Desconfia de sumiço</dt><dd data-en="If more than half the files vanish at once, it stops and warns you instead of deleting them on the other side.">Se mais da metade dos arquivos some de uma vez, ela para e avisa, em vez de apagar do outro lado.</dd></div>
+      <div><dt data-en="Quits for real">Encerra de verdade</dt><dd data-en="Quit closes everything: no sync keeps running in hiding.">Encerrar fecha tudo: nenhuma sincronização fica rodando escondida.</dd></div>
+      <div><dt data-en="Works with any folder">Serve para qualquer pasta</dt><dd data-en="Obsidian notes, college work, whatever you want. The list lives in a plain file.">As notas do Obsidian, a faculdade, o que você quiser. A lista fica num arquivo simples.</dd></div>
+      <div><dt data-en="No one in between">Sem ninguém no meio</dt><dd data-en="Files go straight from the computer to Google Drive, with no server in between.">Os arquivos vão direto do computador para o Google Drive, sem servidor intermediário.</dd></div>
+    </dl>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="What’s inside">O que tem dentro</h2>
+    <dl class="ficha grupo">
+      <div><dt data-en="Status">Estado</dt><dd data-en="Version 2.0, in use">Versão 2.0, em uso</dd></div>
+      <div><dt data-en="Engine">Motor</dt><dd data-en="rclone bisync">rclone bisync</dd></div>
+      <div><dt data-en="Language">Linguagem</dt><dd data-en="Python">Python</dd></div>
+      <div><dt data-en="Interval">Intervalo</dt><dd data-en="5 minutes">5 minutos</dd></div>
+      <div><dt data-en="Conflicts">Conflitos</dt><dd data-en="The other version becomes note.conflict1.md">A outra versão vira nota.conflito1.md</dd></div>
+      <div><dt data-en="On Linux">No Linux</dt><dd data-en="systemd service">Serviço do systemd</dd></div>
+      <div><dt data-en="Left out">Fica de fora</dt><dd data-en="Each computer’s window layout">Layout de janelas de cada computador</dd></div>
+    </dl>
+    <p class="mais" data-en="Built on &lt;a href=&quot;https://rclone.org&quot;&gt;rclone&lt;/a&gt;, an open-source tool. See the &lt;a href=&quot;privacy.html&quot;&gt;privacy policy&lt;/a&gt;.">Construída sobre o <a href="https://rclone.org">rclone</a>, ferramenta de código aberto. Veja a <a href="privacy.html">política de privacidade</a>.</p>
+  </section>
+
+  <nav class="outros" aria-label="Outros programas">
+    <p class="rotulo" data-en="see also">veja também</p>
+    <div class="links">
+      <a href="nauticobot.html">NáuticoBot<span class="seta">→</span></a>
+      <a href="lance-a-lance.html">Lance a Lance<span class="seta">→</span></a>
+    </div>
+  </nav>
 </main>
-<footer class="rodape"><span>magaRAW, 2026</span><a href="https://github.com/rafamagsINTL">GitHub</a><a href="https://www.linkedin.com/in/rafael-magalhaes8/">LinkedIn</a><a href="https://www.youtube.com/@maga_raw">YouTube</a><a href="privacy.html">Privacidade</a></footer>
-</div><script>addEventListener('dragstart',(e)=>e.preventDefault())</script>
+
+<footer class="rodape" id="contato">
+  <div class="contato">
+    <p class="rotulo" data-en="contact">contato</p>
+    <nav class="links" aria-label="Contato">
+      <a href="https://github.com/rafamagsINTL">GitHub<span class="seta">↗</span></a>
+      <a href="https://www.linkedin.com/in/rafael-magalhaes8/">LinkedIn<span class="seta">↗</span></a>
+      <a href="https://www.youtube.com/@maga_raw">YouTube<span class="seta">↗</span></a>
+    </nav>
+  </div>
+  <p class="fim"><span>magaRAW, 2026</span><a href="privacy.html" data-en="privacy">privacidade</a></p>
+</footer>
+
+<script src="lingua.js?v=25"></script>
+<script src="rolagem.js?v=25"></script>
+<script src="cursor.js?v=25" defer></script>
+<script src="anima.js?v=25" defer></script>
 </body>
 </html>
