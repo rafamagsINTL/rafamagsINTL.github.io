@@ -104,3 +104,7 @@ figcaption{font-size:15px;color:var(--cinza);margin-top:10px}
 .bloco>.dados{max-width:820px}
 .laranja{color:var(--sinal)}
 figure img{border:1px solid var(--linha)}
+
+/* nada de selecionar texto ou arrastar imagem (pedido do dono) */
+html{-webkit-user-select:none;user-select:none}
+img,svg{-webkit-user-drag:none;user-select:none}

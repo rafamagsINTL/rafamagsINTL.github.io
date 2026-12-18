@@ -44,6 +44,7 @@
       vistos.observe(caixa); seta.classList.add('aparece'); seta.style.transitionDelay = `${n * 120 + 300}ms`; vistos.observe(seta);
     });
     palavras();
+    document.fonts.ready.then(() => setTimeout(posiciona, 50)); // mede depois que o nome já foi quebrado
   };
 
   // texto final: cada palavra vai de apagada a acesa conforme o parágrafo atravessa a tela
@@ -69,6 +70,24 @@
     const frase = document.querySelector('.frase'); quebra(frase, false, 0); frase.classList.add('ja');
     palavras();
   });
+  // desenho de cada programa logo à direita da primeira linha do nome, centrado nela; se não couber, fica onde o CSS põe
+  const posiciona = () => document.querySelectorAll('.prog .texto').forEach((tx) => {
+    const d = tx.querySelector('.desenho'); if (!d || d.classList.contains('acima')) return;
+    d.classList.add('ao-lado'); d.style.left = d.style.top = '';
+    const ps = [...tx.querySelectorAll('h2 .palavra')]; if (!ps.length) { d.classList.remove('ao-lado'); return; }
+    const t0 = ps[0].getBoundingClientRect().top;
+    const linha = ps.filter((p) => Math.abs(p.getBoundingClientRect().top - t0) < 4);
+    const r = linha[linha.length - 1].getBoundingClientRect(), b = tx.getBoundingClientRect(), dd = d.getBoundingClientRect();
+    const folga = r.height * 0.3, limite = Math.min(tx.parentElement.getBoundingClientRect().right, innerWidth - 12);
+    if (r.right + folga + dd.width > limite) { d.classList.remove('ao-lado'); return; }
+    d.style.left = `${r.right - b.left + folga}px`;
+    d.style.top = `${r.top - b.top + (r.height - dd.height) / 2}px`;
+  });
+  let espera;
+  addEventListener('resize', () => { clearTimeout(espera); espera = setTimeout(posiciona, 120); });
+  // imagens não se arrastam
+  addEventListener('dragstart', (e) => e.preventDefault());
+
   // depois do lingua.js (que troca os textos no DOMContentLoaded), para não quebrar o texto antes da troca
   if (document.readyState === 'complete') comeca(); else addEventListener('DOMContentLoaded', comeca);
 })();
