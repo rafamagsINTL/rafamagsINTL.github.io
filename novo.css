@@ -133,8 +133,13 @@ main{padding:clamp(90px,12vw,190px) clamp(18px,3vw,40px) 0;display:grid;gap:clam
 .desenho.acima{top:-112px}
 @media(max-width:820px){.desenho{position:static;display:block;height:76px;margin:6px 0 8px}}
 .desenho.ao-lado{position:absolute;display:block;margin:0}
-.preco{stroke-dasharray:220;animation:traca 5s cubic-bezier(.3,.6,.2,1) infinite}
-@keyframes traca{0%{stroke-dashoffset:220}55%,100%{stroke-dashoffset:0}}
+/* a âncora do NáuticoBot balança presa na superfície; a etiqueta laranja balança atrasada, como se estivesse solta */
+.desenho .onda{animation:onda 1.6s linear infinite}
+@keyframes onda{to{transform:translateX(16px)}}
+.desenho .ancora{transform-box:view-box;transform-origin:60px 9px;animation:balanca 4.4s ease-in-out infinite}
+@keyframes balanca{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.desenho .etiqueta{transform-box:fill-box;transform-origin:50% 0;animation:solta 4.4s ease-in-out -.7s infinite}
+@keyframes solta{0%,100%{transform:rotate(16deg)}50%{transform:rotate(-12deg)}}
 .desenho .aviso-halo{transform-box:fill-box;transform-origin:center;animation:halo 2.2s ease-out infinite}
 @keyframes halo{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
 .desenho .aviso{animation:pisca 2.2s ease-in-out infinite}
