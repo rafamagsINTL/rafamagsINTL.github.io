@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Capivara · magaRAW</title>
+<meta name="description" content="Capivara: revisor de partidas do Chess.com com o Stockfish no navegador.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="magaRAW">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Capivara · magaRAW">
+<meta property="og:description" content="Capivara: revisor de partidas do Chess.com com o Stockfish no navegador.">
+<meta property="og:url" content="https://rafamagsintl.github.io/capivara.html">
+<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg?v=23">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="magaRAW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0812">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=22">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=22">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="novo.css?v=29">
+<link rel="stylesheet" href="pagina.css?v=25">
+</head>
+<body class="pagina">
+<header class="barra">
+  <a class="marca" href="./"><img src="star-mark.webp?v=22" alt="" width="26" height="26">magaRAW</a>
+  <nav aria-label="Principal"><a href="./#programas" data-en="work">programas</a><a href="#contato" data-en="contact">contato</a><button class="lingua" type="button" aria-label="Mudar o idioma / change language"><span class="pt">PT</span><i></i><span class="en">EN</span></button></nav>
+</header>
+<main>
+  <section class="abertura grade">
+    <a class="volta" href="./#programas" data-en="← all programs">← todos os programas</a>
+    <div class="cabeca"><h1 class="titulo" style="view-transition-name:nome-capivara">Capivara</h1>
+      <svg class="desenho" style="view-transition-name:desenho-capivara" viewBox="0 0 120 110" aria-hidden="true">
+        <rect x="8" y="4" width="96" height="96" fill="none" stroke="#3b3160" stroke-width="1.5"/>
+        <rect x="8" y="4" width="24" height="24" fill="none"/><rect x="32" y="4" width="24" height="24" fill="#2a2146"/><rect x="56" y="4" width="24" height="24" fill="none"/><rect x="80" y="4" width="24" height="24" fill="#2a2146"/><rect x="8" y="28" width="24" height="24" fill="#2a2146"/><rect x="32" y="28" width="24" height="24" fill="none"/><rect x="56" y="28" width="24" height="24" fill="#2a2146"/><rect x="80" y="28" width="24" height="24" fill="none"/><rect x="8" y="52" width="24" height="24" fill="none"/><rect x="32" y="52" width="24" height="24" fill="#2a2146"/><rect x="56" y="52" width="24" height="24" fill="none"/><rect x="80" y="52" width="24" height="24" fill="#2a2146"/><rect x="8" y="76" width="24" height="24" fill="#2a2146"/><rect x="32" y="76" width="24" height="24" fill="none"/><rect x="56" y="76" width="24" height="24" fill="#2a2146"/><rect x="80" y="76" width="24" height="24" fill="none"/>
+        <rect class="destino" x="8" y="4" width="24" height="24" fill="#ff7a1a"/>
+        <g class="cavalo"><path d="M-7 9H7L6 5C6 0 5-4 1-8L0-10-2-7C-5-6-8-3-8 0L-6 2-2 0-4 5Z" fill="#b9a8f5"/></g>
+      </svg></div>
+    <div class="linha-info"><p class="sub" data-en="Chess game reviewer">Revisor de partidas de xadrez</p><ul class="tags"><li>javascript</li><li>stockfish</li><li class="vivo" data-en="in testing">em teste</li></ul></div>
+  </section>
+
+  <section class="grade"><p class="lead" data-en="It fetches your Chess.com games and reviews every move with Stockfish, right in the browser: where the game turned, what was better and the mistakes you keep making.">Busca suas partidas no Chess.com e revisa cada lance com o Stockfish, direto no navegador: onde o jogo virou, o que era melhor e os erros que se repetem.</p></section>
+
+  <section class="telas grade">
+    <figure class="revela larga1"><div class="quadro"><span class="rotulo-foto" data-en="01 / Morphy’s Opera Game, 1858">01 / a Partida da Ópera, de Morphy, 1858</span><img src="img/lance-revisao.webp" alt="Revisão de uma partida no Capivara: tabuleiro, gráfico de avaliação e lances classificados" width="2000" height="1250"></div></figure>
+    <figure class="revela larga2"><div class="quadro"><span class="rotulo-foto" data-en="02 / your mistake comes back as a puzzle">02 / o erro volta como exercício</span><img src="img/lance-treino.webp" alt="Aba Treino: ache um lance melhor numa posição da partida" width="1600" height="1000" loading="lazy"></div></figure>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="How it works">Como funciona</h2>
+    <ol class="fluxo grupo">
+      <li><i data-en="→">→</i><b data-en="Chess.com">Chess.com</b><span data-en="Downloads your public games">Baixa suas partidas públicas</span></li>
+      <li><i data-en="→">→</i><b data-en="Stockfish">Stockfish</b><span data-en="Evaluates every position in the browser">Avalia cada posição no navegador</span></li>
+      <li><i data-en="→">→</i><b data-en="Grading">Classificação</b><span data-en="From best move to blunder">Do melhor lance ao erro grave</span></li>
+      <li class="chega"><i data-en="from your mistakes">com os seus erros</i><b data-en="Training">Treino</b><span data-en="Become puzzles">Viram exercícios</span></li>
+    </ol>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="What it does">O que ele faz</h2>
+    <dl class="faz grupo">
+      <div><dt data-en="Reviews move by move">Revisa lance a lance</dt><dd data-en="Board, evaluation bar and every move graded, from best to blunder.">Tabuleiro, barra de avaliação e cada lance classificado, do melhor à capivarada.</dd></div>
+      <div><dt data-en="Trains on your mistakes">Treina com os seus erros</dt><dd data-en="The turning points of your games become puzzles: find the better move.">Os momentos decisivos das suas partidas viram exercícios: ache o lance melhor.</dd></div>
+      <div><dt data-en="Shows where you go wrong">Mostra onde você erra</dt><dd data-en="Heat map, openings, colors, pieces and time of day reveal what keeps happening.">Mapa de calor, aberturas, cores, peças e horários revelam o que se repete.</dd></div>
+      <div><dt data-en="Explains, if you want">Explica, se você quiser</dt><dd data-en="With a Claude API key, moves get explanations. The key stays in your browser.">Com uma chave da API do Claude, os lances ganham explicações. A chave fica só no seu navegador.</dd></div>
+    </dl>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="What’s inside">O que tem dentro</h2>
+    <dl class="ficha grupo">
+      <div><dt data-en="Status">Estado</dt><dd data-en="In testing">Em teste</dd></div>
+      <div><dt data-en="Interface">Interface</dt><dd data-en="HTML, CSS and JavaScript, in a single file">HTML, CSS e JavaScript, num arquivo só</dd></div>
+      <div><dt data-en="Engine">Motor</dt><dd data-en="Stockfish in the browser (Web Worker)">Stockfish no navegador (Web Worker)</dd></div>
+      <div><dt data-en="Game rules">Regras do jogo</dt><dd data-en="chess.js">chess.js</dd></div>
+      <div><dt data-en="Games">Partidas</dt><dd data-en="Chess.com public API, no login and no password">API pública do Chess.com, sem login e sem senha</dd></div>
+      <div><dt data-en="Where it runs">Onde roda</dt><dd data-en="On Windows, with a local server">No Windows, com um servidor local</dd></div>
+      <div><dt data-en="Your data">Seus dados</dt><dd data-en="Stay on your computer">Ficam no seu computador</dd></div>
+    </dl>
+  </section>
+
+  <nav class="outros" aria-label="Outros programas">
+    <p class="rotulo" data-en="see also">veja também</p>
+    <div class="links">
+      <a href="nauticobot.html">NáuticoBot<span class="seta">→</span></a>
+      <a href="orbita.html">Órbita<span class="seta">→</span></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="rodape" id="contato">
+  <div class="contato">
+    <p class="rotulo" data-en="contact">contato</p>
+    <nav class="links" aria-label="Contato">
+      <a href="https://github.com/rafamagsINTL">GitHub<span class="seta">↗</span></a>
+      <a href="https://www.linkedin.com/in/rafael-magalhaes8/">LinkedIn<span class="seta">↗</span></a>
+      <a href="https://www.youtube.com/@maga_raw">YouTube<span class="seta">↗</span></a>
+    </nav>
+  </div>
+  <p class="fim"><span>magaRAW, 2026</span><a href="privacy.html" data-en="privacy">privacidade</a></p>
+</footer>
+
+<script src="lingua.js?v=25"></script>
+<script src="rolagem.js?v=25"></script>
+<script src="cursor.js?v=25" defer></script>
+<script src="anima.js?v=29" defer></script>
+</body>
+</html>

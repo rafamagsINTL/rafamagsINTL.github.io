@@ -98,7 +98,10 @@
     const t0 = ps[0].getBoundingClientRect().top;
     const linha = ps.filter((p) => Math.abs(p.getBoundingClientRect().top - t0) < 4);
     const r = linha[linha.length - 1].getBoundingClientRect(), b = tx.getBoundingClientRect(), dd = d.getBoundingClientRect();
-    const folga = r.height * 0.3, limite = Math.min(tx.parentElement.getBoundingClientRect().right, innerWidth - 12);
+    let limite = Math.min(tx.parentElement.getBoundingClientRect().right, innerWidth - 12);
+    const foto = tx.parentElement.querySelector('.foto')?.getBoundingClientRect(); // não invade a tela ao lado
+    if (foto && foto.left > b.left) limite = Math.min(limite, foto.left - 24);
+    const folga = r.height * 0.3;
     if (r.right + folga + dd.width > limite) { d.classList.remove('ao-lado'); return; }
     d.style.left = `${r.right - b.left + folga}px`;
     d.style.top = `${r.top - b.top + (r.height - dd.height) / 2}px`;
