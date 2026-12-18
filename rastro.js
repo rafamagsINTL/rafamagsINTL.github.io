@@ -55,7 +55,9 @@
     cols = Math.ceil(r.width / CW); rows = Math.ceil(r.height / LH);
     campo = new Float32Array(cols * rows);
     semente = new Float32Array(cols * rows).map(() => Math.random());
-    mapear();
+    // o canvas não espera a fonte carregar sozinho: pede a fonte exata do nome antes de desenhar a máscara
+    const fontes = [...h1.querySelectorAll('span')].map((sp) => { const cs = getComputedStyle(sp); return `${cs.fontWeight} 100px ${cs.fontFamily}`; });
+    Promise.all(fontes.map((f) => document.fonts.load(f))).then(mapear, mapear);
   };
 
   base.addEventListener('pointermove', (e) => {
