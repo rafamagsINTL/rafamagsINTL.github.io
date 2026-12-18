@@ -158,3 +158,25 @@ main{padding:clamp(90px,12vw,190px) clamp(18px,3vw,40px) 0;display:grid;gap:clam
 /* nada de selecionar texto ou arrastar imagem: o site é para ver e clicar (pedido do dono) */
 html{-webkit-user-select:none;user-select:none}
 img,svg{-webkit-user-drag:none;user-select:none}
+
+/* troca de página com animação (Chrome, Edge e Safari; no Firefox a página só troca): o nome e o desenho de cada
+   programa viajam entre a página inicial e a página dele; o resto esmaece. anima.js evita repetir a subida das letras. */
+@view-transition{navigation:auto}
+.texto h2{width:fit-content}
+.prog:has(a[href="nauticobot.html"]) h2{view-transition-name:nome-nauticobot}
+.prog:has(a[href="lance-a-lance.html"]) h2{view-transition-name:nome-lance-a-lance}
+.prog:has(a[href="orbita.html"]) h2{view-transition-name:nome-orbita}
+.prog:has(a[href="nauticobot.html"]) .desenho{view-transition-name:desenho-nauticobot}
+.prog:has(a[href="lance-a-lance.html"]) .desenho{view-transition-name:desenho-lance-a-lance}
+.prog:has(a[href="orbita.html"]) .desenho{view-transition-name:desenho-orbita}
+::view-transition-group(*){animation-duration:.8s;animation-timing-function:cubic-bezier(.65,0,.2,1)}
+::view-transition-old(root){animation:.3s ease both vt-sai}
+::view-transition-new(root){animation:.55s ease .2s both vt-entra}
+@keyframes vt-sai{to{opacity:0}}
+@keyframes vt-entra{from{opacity:0}}
+.imediato .sobe>i{transition:none!important}
+/* o nome e o desenho trocam de imagem logo no começo, para não ficar um fantasma das duas versões cruzando */
+::view-transition-old(nome-nauticobot),::view-transition-old(nome-lance-a-lance),::view-transition-old(nome-orbita),
+::view-transition-old(desenho-nauticobot),::view-transition-old(desenho-lance-a-lance),::view-transition-old(desenho-orbita){animation:.18s ease both vt-sai}
+::view-transition-new(nome-nauticobot),::view-transition-new(nome-lance-a-lance),::view-transition-new(nome-orbita),
+::view-transition-new(desenho-nauticobot),::view-transition-new(desenho-lance-a-lance),::view-transition-new(desenho-orbita){animation:.18s ease both vt-entra}

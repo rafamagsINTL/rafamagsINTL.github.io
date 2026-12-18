@@ -19,6 +19,10 @@
       porLetra ? `<span class="palavra">${[...p].map(peca).join('')}</span>` : peca(p)).join(' ')).join('<br>');
   };
 
+  // chegou por uma troca de página animada? então o nome já vem pronto (sem as letras subirem de novo)
+  addEventListener('pageswap', (e) => { if (e.viewTransition) sessionStorage.setItem('transicao', '1'); });
+  const veio = sessionStorage.getItem('transicao') === '1'; sessionStorage.removeItem('transicao');
+  const pronto = (el) => { if (veio) el.classList.add('ja', 'imediato'); };
   let comecou = false;
   const comeca = () => {
     comecou = true;
@@ -27,7 +31,7 @@
     if (frase) { quebra(frase, false, 45, 150); requestAnimationFrame(() => requestAnimationFrame(() => frase.classList.add('ja'))); }
     // programas: nome letra por letra; depois texto, etiquetas e link
     document.querySelectorAll('.prog').forEach((prog) => {
-      const h2 = prog.querySelector('h2'); quebra(h2.querySelector('a') || h2, true, 32, 250);
+      const h2 = prog.querySelector('h2'); quebra(h2.querySelector('a') || h2, true, 32, 250); pronto(h2);
       [...prog.querySelectorAll('.texto p, .tags li, .ver')].forEach((el, n) => {
         el.classList.add('aparece'); el.style.transitionDelay = `${450 + n * 70}ms`;
       });
@@ -48,7 +52,7 @@
     // páginas dos programas: nome letra por letra ao abrir; títulos ao chegar; texto de abertura palavra por palavra;
     // telas com a mesma cortina da página inicial; o resto sobe em sequência dentro de cada grupo
     const titulo = document.querySelector('.titulo');
-    if (titulo) { quebra(titulo, true, 38, 150); requestAnimationFrame(() => requestAnimationFrame(() => titulo.classList.add('ja'))); }
+    if (titulo) { quebra(titulo, true, 38, 150); pronto(titulo); requestAnimationFrame(() => requestAnimationFrame(() => titulo.classList.add('ja'))); }
     document.querySelectorAll('.secao h2').forEach((h) => { quebra(h, true, 26); vistos.observe(h); });
     document.querySelectorAll('.lead').forEach((l) => { quebra(l, false, 30, 200); vistos.observe(l); });
     document.querySelectorAll('.grupo').forEach((g) => [...g.children].forEach((el, n) => {
