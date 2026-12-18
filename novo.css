@@ -51,6 +51,7 @@ main{padding:clamp(90px,12vw,190px) clamp(18px,3vw,40px) 0;display:grid;gap:clam
 .origem{padding:clamp(130px,16vw,260px) clamp(18px,3vw,40px)}
 .origem p{font:500 clamp(28px,3.6vw,56px)/1.12 var(--sans);max-width:24ch;letter-spacing:-.01em}
 
+#programas+.rodape{margin-top:clamp(140px,17vw,280px)} /* sem a frase final: o espaço fica aqui */
 .rodape{border-top:1px solid var(--linha);padding:clamp(30px,4vw,56px) clamp(18px,3vw,40px) 26px}
 .contato{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
 .rotulo{font:400 13px/1 var(--mono);color:var(--apagado)}
