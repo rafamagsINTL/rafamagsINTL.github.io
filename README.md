@@ -9,7 +9,8 @@ para rodar sozinhas. Site estático (HTML, CSS e JavaScript), publicado pelo Git
 | `index.html` | Início: a estrela em caracteres, o nome grande e uma tela de cada programa (PT/EN) |
 | `orbita.html` | Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows |
 | `nauticobot.html` | NáuticoBot: avisa quando um produto dos grupos de promoção chega ao menor preço |
-| `lance-a-lance.html` | Lance a Lance: analisa partidas do Chess.com com o Stockfish no navegador |
+| `capivara.html` | Capivara (até 18/12/2026 "Lance a Lance"): analisa partidas do Chess.com com o Stockfish no navegador |
+| `lance-a-lance.html` | Só redireciona para `capivara.html` (links antigos) |
 | `privacy.html` | Política de privacidade da Órbita. O Google exige essa página para o login do Google Drive: **não apagar** |
 
 ## Outros arquivos
