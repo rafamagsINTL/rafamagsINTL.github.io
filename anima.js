@@ -28,7 +28,7 @@
     comecou = true;
     // capa: a frase sobe palavra por palavra assim que a página abre
     const frase = document.querySelector('.frase');
-    if (frase) { quebra(frase, false, 45, 150); requestAnimationFrame(() => requestAnimationFrame(() => frase.classList.add('ja'))); }
+    if (frase) { quebra(frase, false, 45, document.documentElement.classList.contains('pela-marca') ? 600 : 150); requestAnimationFrame(() => requestAnimationFrame(() => frase.classList.add('ja'))); }
     // programas: nome letra por letra; depois texto, etiquetas e link
     document.querySelectorAll('.prog').forEach((prog) => {
       const h2 = prog.querySelector('h2'); quebra(h2.querySelector('a') || h2, true, 32, 250); pronto(h2);
@@ -64,6 +64,7 @@
     }), { rootMargin: '0px 0px -12% 0px' });
     document.querySelectorAll('.revela').forEach((el) => cortina.observe(el));
     palavras();
+    if (veio) posiciona(); // o desenho já está no lugar quando chega viajando
     document.fonts.ready.then(() => setTimeout(posiciona, 50)); // mede depois que o nome já foi quebrado
   };
 

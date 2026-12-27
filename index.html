@@ -23,11 +23,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="novo.css?v=30">
+<link rel="stylesheet" href="novo.css?v=31">
+<script src="volta.js?v=1"></script>
 </head>
 <body>
 <header class="barra">
-  <a class="marca" href="./"><img src="star-mark.webp?v=22" alt="" width="26" height="26">magaRAW</a>
+  <a class="marca" href="./"><img src="star-mark.webp?v=22" alt="" width="26" height="26"><span>magaRAW</span></a>
   <nav aria-label="Principal"><a href="#programas" data-en="work">programas</a><a href="#contato" data-en="contact">contato</a><button class="lingua" type="button" aria-label="Mudar o idioma / change language"><span class="pt">PT</span><i></i><span class="en">EN</span></button></nav>
 </header>
 
@@ -41,7 +42,7 @@
 </section>
 
 <main id="programas">
-  <article class="prog esq">
+  <article class="prog esq" id="nauticobot">
     <div class="foto painel fones">
       <span class="rotulo-foto" data-en="01 / Telegram mini app">01 / mini app no Telegram</span>
       <img src="img/nautico-app.webp?v=2" alt="Mini app do NáuticoBot com o gráfico de preço de uma RTX 5060" width="900" height="1423">
@@ -69,7 +70,7 @@
     </div>
   </article>
 
-  <article class="prog dir">
+  <article class="prog dir" id="capivara">
     <div class="foto">
       <span class="rotulo-foto" data-en="02 / game review">02 / revisão de uma partida</span>
       <img src="img/lance-revisao.webp?v=2" alt="Revisão de uma partida no Capivara: tabuleiro, gráfico de avaliação e lances classificados" width="2000" height="1250" loading="lazy">
@@ -88,7 +89,7 @@
     </div>
   </article>
 
-  <article class="prog esq">
+  <article class="prog esq" id="orbita">
     <div class="foto painel esquema">
       <span class="rotulo-foto" data-en="03 / folders stay the same">03 / as pastas ficam iguais</span>
       <span class="no">Windows</span><span class="seta">⇅ 5 min</span><span class="no centro">Google Drive</span><span class="seta">⇅ 5 min</span><span class="no">Linux</span>
@@ -129,6 +130,6 @@
 <script src="cursor.js?v=25" defer></script>
 <script src="ascii.js?v=25" defer></script>
 <script src="rastro.js?v=25" defer></script>
-<script src="anima.js?v=29" defer></script>
+<script src="anima.js?v=30" defer></script>
 </body>
 </html>

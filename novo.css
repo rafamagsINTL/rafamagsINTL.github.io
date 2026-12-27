@@ -167,13 +167,17 @@ img,svg{-webkit-user-drag:none;user-select:none}
 /* troca de página com animação (Chrome, Edge e Safari; no Firefox a página só troca): o nome e o desenho de cada
    programa viajam entre a página inicial e a página dele; o resto esmaece. anima.js evita repetir a subida das letras. */
 @view-transition{navigation:auto}
-.texto h2{width:fit-content}
+.texto h2{width:fit-content}.prog{scroll-margin-top:72px}
 .prog:has(a[href="nauticobot.html"]) h2{view-transition-name:nome-nauticobot}
 .prog:has(a[href="capivara.html"]) h2{view-transition-name:nome-capivara}
 .prog:has(a[href="orbita.html"]) h2{view-transition-name:nome-orbita}
 .prog:has(a[href="nauticobot.html"]) .desenho{view-transition-name:desenho-nauticobot}
 .prog:has(a[href="capivara.html"]) .desenho{view-transition-name:desenho-capivara}
 .prog:has(a[href="orbita.html"]) .desenho{view-transition-name:desenho-orbita}
+/* pela marca do topo (volta.js): a estrelinha vira a estrela da capa e o nome pequeno vira o gigante; os programas só esmaecem */
+.pela-marca .prog h2,.pela-marca .prog .desenho,.pela-marca .titulo,.pela-marca .cabeca .desenho{view-transition-name:none!important}
+.pela-marca body:not(:has(.capa)) .marca img,.pela-marca .ascii{view-transition-name:estrela}
+.pela-marca body:not(:has(.capa)) .marca span,.pela-marca .nome-grande{view-transition-name:marca}
 ::view-transition-group(*){animation-duration:.8s;animation-timing-function:cubic-bezier(.65,0,.2,1)}
 ::view-transition-old(root){animation:.3s ease both vt-sai}
 ::view-transition-new(root){animation:.55s ease .2s both vt-entra}
@@ -185,3 +189,5 @@ img,svg{-webkit-user-drag:none;user-select:none}
 ::view-transition-old(desenho-nauticobot),::view-transition-old(desenho-capivara),::view-transition-old(desenho-orbita){animation:.18s ease both vt-sai}
 ::view-transition-new(nome-nauticobot),::view-transition-new(nome-capivara),::view-transition-new(nome-orbita),
 ::view-transition-new(desenho-nauticobot),::view-transition-new(desenho-capivara),::view-transition-new(desenho-orbita){animation:.18s ease both vt-entra}
+::view-transition-old(estrela),::view-transition-old(marca){animation:.22s ease both vt-sai}
+::view-transition-new(estrela),::view-transition-new(marca){animation:.22s ease both vt-entra}
