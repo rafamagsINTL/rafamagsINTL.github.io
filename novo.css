@@ -92,10 +92,30 @@ main{padding:clamp(90px,12vw,190px) clamp(18px,3vw,40px) 0;display:grid;gap:clam
 .f2 .texto h2{font-size:clamp(52px,7vw,112px)}
 
 /* esquema da Órbita */
-.esquema{flex-direction:column;gap:0;padding-top:34px;font:500 15px/1 var(--mono)}
-.esquema .no{display:block;border:1px solid var(--apagado);padding:16px 22px;min-width:200px;text-align:center}
-.esquema .centro{background:var(--laranja);border-color:var(--laranja);color:var(--fundo)}
-.esquema .seta{display:block;color:var(--apagado);font-size:13px;padding:14px 0}
+.pastas svg{width:100%;height:auto;font:400 19px/1 var(--mono);fill:var(--texto)}
+.pastas .fundo{fill:var(--fundo);stroke:var(--linha);stroke-width:1.5}
+.pastas .fio{stroke:var(--linha);stroke-width:1.5}
+.pastas .nome{font:800 21px/1 var(--largo);font-stretch:125%;letter-spacing:-.02em}
+.pastas .controle,.pastas .icone{fill:none;stroke:var(--apagado);stroke-width:1.5}
+.pastas .quando,.pastas .ritmo{fill:var(--apagado);font-size:17px}.pastas .quando{text-anchor:end}
+.pastas .trilha{fill:none;stroke:var(--apagado);stroke-width:2;stroke-dasharray:2 8}
+.pastas .drive rect{fill:var(--laranja)}.pastas .drive text{fill:var(--fundo);font-weight:500;text-anchor:middle}
+.pastas .pacote,.pastas .faixa,.pastas .agora{fill:var(--laranja)}
+/* um arquivo muda no Windows, passa pelo Drive e chega no Linux; tudo no mesmo relógio de 9 s */
+.pastas .faixa{opacity:0}.pastas .agora{opacity:0}.pastas .pacote{opacity:0}
+.pastas .origem-j .faixa{animation:pf-a 9s linear infinite}.pastas .destino-j .faixa{animation:pf-b 9s linear infinite}
+.pastas .origem-j .agora{animation:pt-a 9s linear infinite}.pastas .destino-j .agora{animation:pt-b 9s linear infinite}
+.pastas .origem-j .antes{animation:px-a 9s linear infinite}
+.pastas .destino-j .antes{animation:px-b 9s linear infinite}
+.pastas .ida{animation:p-ida 9s cubic-bezier(.65,0,.2,1) infinite}.pastas .chega{animation:p-chega 9s cubic-bezier(.65,0,.2,1) infinite}
+@keyframes pf-a{0%,8%{opacity:0}11%,86%{opacity:.16}92%,100%{opacity:0}}
+@keyframes pf-b{0%,54%{opacity:0}57%,86%{opacity:.16}92%,100%{opacity:0}}
+@keyframes pt-a{0%,8%{opacity:0}11%,86%{opacity:1}92%,100%{opacity:0}}
+@keyframes pt-b{0%,54%{opacity:0}57%,86%{opacity:1}92%,100%{opacity:0}}
+@keyframes px-a{0%,8%{opacity:1}11%,86%{opacity:0}92%,100%{opacity:1}}
+@keyframes px-b{0%,54%{opacity:1}57%,86%{opacity:0}92%,100%{opacity:1}}
+@keyframes p-ida{0%,14%{opacity:0;transform:translate(405px,193px)}15%{opacity:1;transform:translate(405px,193px)}30%{opacity:1;transform:translate(500px,193px)}31%,100%{opacity:0;transform:translate(500px,193px)}}
+@keyframes p-chega{0%,36%{opacity:0;transform:translate(565px,205px)}37%{opacity:1;transform:translate(565px,205px)}53%{opacity:1;transform:translate(565px,365px)}54%,100%{opacity:0;transform:translate(565px,365px)}}
 .rastro{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
 .lingua{display:inline-flex;align-items:center;gap:7px;margin-left:26px;padding:6px 10px;border:1px solid var(--linha);border-radius:99px;background:none;color:var(--apagado);font:500 12px/1 var(--mono);cursor:pointer}
 .lingua i{position:relative;width:22px;height:12px;border-radius:99px;background:var(--linha)}
