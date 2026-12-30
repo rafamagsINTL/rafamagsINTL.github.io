@@ -178,6 +178,14 @@ main{padding:clamp(90px,12vw,190px) clamp(18px,3vw,40px) 0;display:grid;gap:clam
   25%,49.99%{transform:translate(72px,0)}
   50%,74.99%{transform:translate(48px,48px)}
   75%,100%{transform:translate(0,72px)}}
+/* o radar: o ponteiro vai e volta no meio círculo; cada ponto acende quando ele passa e apaga devagar */
+.desenho .ponteiro{transform-box:view-box;transform-origin:60px 86px;animation:varre 8s linear infinite}
+@keyframes varre{0%,100%{transform:rotate(4deg)}50%{transform:rotate(176deg)}}
+.achado{opacity:.22;animation:8s linear infinite}
+.a1{animation-name:ve1}.a2{animation-name:ve2}.a3{animation-name:ve3}
+@keyframes ve1{0%{opacity:.6}11%{opacity:.22}12%{opacity:1}34%,87%{opacity:.22}88%{opacity:1}100%{opacity:.6}}
+@keyframes ve2{0%,31.5%{opacity:.3}32.5%{opacity:1}54%{opacity:.45}67%{opacity:.3}68%{opacity:1}90%,100%{opacity:.3}}
+@keyframes ve3{0%,42%{opacity:.22}43%{opacity:1}56%{opacity:.6}57%{opacity:1}79%,100%{opacity:.22}}
 .nome-grande{padding-bottom:.17em}.f2 .nome-grande{padding-bottom:0}
 
 /* nada de selecionar texto ou arrastar imagem: o site é para ver e clicar (pedido do dono) */
@@ -191,9 +199,11 @@ img,svg{-webkit-user-drag:none;user-select:none}
 .prog:has(a[href="nauticobot.html"]) h2{view-transition-name:nome-nauticobot}
 .prog:has(a[href="capivara.html"]) h2{view-transition-name:nome-capivara}
 .prog:has(a[href="orbita.html"]) h2{view-transition-name:nome-orbita}
+.prog:has(a[href="radar.html"]) h2{view-transition-name:nome-radar}
 .prog:has(a[href="nauticobot.html"]) .desenho{view-transition-name:desenho-nauticobot}
 .prog:has(a[href="capivara.html"]) .desenho{view-transition-name:desenho-capivara}
 .prog:has(a[href="orbita.html"]) .desenho{view-transition-name:desenho-orbita}
+.prog:has(a[href="radar.html"]) .desenho{view-transition-name:desenho-radar}
 /* pela marca do topo (volta.js): a estrelinha vira a estrela da capa e o nome pequeno vira o gigante; os programas só esmaecem */
 .pela-marca .prog h2,.pela-marca .prog .desenho,.pela-marca .titulo,.pela-marca .cabeca .desenho{view-transition-name:none!important}
 .pela-marca body:not(:has(.capa)) .marca img,.pela-marca .ascii{view-transition-name:estrela}
@@ -205,9 +215,9 @@ img,svg{-webkit-user-drag:none;user-select:none}
 @keyframes vt-entra{from{opacity:0}}
 .imediato .sobe>i{transition:none!important}
 /* o nome e o desenho trocam de imagem logo no começo, para não ficar um fantasma das duas versões cruzando */
-::view-transition-old(nome-nauticobot),::view-transition-old(nome-capivara),::view-transition-old(nome-orbita),
-::view-transition-old(desenho-nauticobot),::view-transition-old(desenho-capivara),::view-transition-old(desenho-orbita){animation:.18s ease both vt-sai}
-::view-transition-new(nome-nauticobot),::view-transition-new(nome-capivara),::view-transition-new(nome-orbita),
-::view-transition-new(desenho-nauticobot),::view-transition-new(desenho-capivara),::view-transition-new(desenho-orbita){animation:.18s ease both vt-entra}
+::view-transition-old(nome-nauticobot),::view-transition-old(nome-capivara),::view-transition-old(nome-orbita),::view-transition-old(nome-radar),
+::view-transition-old(desenho-nauticobot),::view-transition-old(desenho-capivara),::view-transition-old(desenho-orbita),::view-transition-old(desenho-radar){animation:.18s ease both vt-sai}
+::view-transition-new(nome-nauticobot),::view-transition-new(nome-capivara),::view-transition-new(nome-orbita),::view-transition-new(nome-radar),
+::view-transition-new(desenho-nauticobot),::view-transition-new(desenho-capivara),::view-transition-new(desenho-orbita),::view-transition-new(desenho-radar){animation:.18s ease both vt-entra}
 ::view-transition-old(estrela),::view-transition-old(marca){animation:.22s ease both vt-sai}
 ::view-transition-new(estrela),::view-transition-new(marca){animation:.22s ease both vt-entra}

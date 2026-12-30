@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar · magaRAW</title>
+<meta name="description" content="Radar: mostra o que se repete nos vídeos de canais pequenos que foram muito vistos.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="magaRAW">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Radar · magaRAW">
+<meta property="og:description" content="Radar: mostra o que se repete nos vídeos de canais pequenos que foram muito vistos.">
+<meta property="og:url" content="https://rafamagsintl.github.io/radar.html">
+<meta property="og:image" content="https://rafamagsintl.github.io/og.jpg?v=23">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="magaRAW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0812">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=23">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=23">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="novo.css?v=33">
+<script src="volta.js?v=1"></script>
+<link rel="stylesheet" href="pagina.css?v=26">
+</head>
+<body class="pagina">
+<header class="barra">
+  <a class="marca" href="./"><img src="star-mark.webp?v=22" alt="" width="26" height="26"><span>magaRAW</span></a>
+  <nav aria-label="Principal"><a href="./#programas" data-en="work">programas</a><a href="#contato" data-en="contact">contato</a><button class="lingua" type="button" aria-label="Mudar o idioma / change language"><span class="pt">PT</span><i></i><span class="en">EN</span></button></nav>
+</header>
+<main>
+  <section class="abertura grade">
+    <a class="volta" href="./#radar" data-en="← all programs">← todos os programas</a>
+    <div class="cabeca"><h1 class="titulo" style="view-transition-name:nome-radar">Radar</h1>
+      <svg class="desenho" style="view-transition-name:desenho-radar" viewBox="0 0 120 110" aria-hidden="true">
+        <g fill="none" stroke="#3b3160" stroke-width="1.5"><path d="M4 86A56 56 0 0 1 116 86M24 86A36 36 0 0 1 96 86M44 86A16 16 0 0 1 76 86"/><path d="M4 86H116" stroke="#b9a8f5" stroke-width="2.5" stroke-linecap="round"/></g>
+        <circle class="achado a1" cx="32.5" cy="61" r="4" fill="#b9a8f5"/><circle class="achado a2" cx="79" cy="46.5" r="5" fill="#ff7a1a"/><circle class="achado a3" cx="84" cy="73" r="3.5" fill="#b9a8f5"/>
+        <path class="ponteiro" d="M60 86H6" stroke="#b9a8f5" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="60" cy="86" r="4.5" fill="#b9a8f5"/>
+      </svg></div>
+    <div class="linha-info"><p class="sub" data-en="Finds what works on YouTube">O que está funcionando no YouTube</p><ul class="tags"><li>javascript</li><li>youtube api</li><li class="vivo" data-en="in testing">em teste</li></ul></div>
+  </section>
+
+  <section class="grade"><p class="lead" data-en="It compares videos from several games on YouTube and shows what small channels with widely watched videos have in common. I built it to choose what to record next.">Compara vídeos de vários jogos no YouTube e mostra o que os canais pequenos com vídeos muito vistos têm em comum. Fiz para escolher meus próximos vídeos.</p></section>
+
+  <section class="telas grade">
+    <figure class="revela larga1"><div class="quadro"><span class="rotulo-foto" data-en="01 / what keeps coming back, made-up data">01 / o que se repete, dados inventados</span><img src="img/radar-padroes.webp?v=1" alt="Tela de padrões do Radar: duração, assunto, jeito do título e expressões, com dados inventados" width="2000" height="1250"></div></figure>
+    <figure class="revela larga2"><div class="quadro"><span class="rotulo-foto" data-en="02 / from idea to video, made-up data">02 / da ideia ao vídeo, dados inventados</span><img src="img/radar-painel.webp?v=1" alt="Painel do Radar com ideias em quatro etapas: ideia, cortando, editando e publicado" width="1600" height="1000" loading="lazy"></div></figure>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="How it works">Como funciona</h2>
+    <ol class="fluxo grupo">
+      <li><i data-en="→">→</i><b data-en="Games">Jogos</b><span data-en="I pick which ones to compare">Escolho quais comparar</span></li>
+      <li><i data-en="→">→</i><b data-en="YouTube">YouTube</b><span data-en="Finds videos through the official API">Busca os vídeos pela API oficial</span></li>
+      <li><i data-en="→">→</i><b data-en="Filter">Filtro</b><span data-en="Picks small channels with widely watched videos">Separa canal pequeno com vídeo muito visto</span></li>
+      <li class="chega"><i data-en="from what keeps coming back">do que se repete</i><b data-en="Ideas">Ideias</b><span data-en="Go to the Panel">Vão para o Painel</span></li>
+    </ol>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="What it does">O que ele faz</h2>
+    <dl class="faz grupo">
+      <div><dt data-en="Compares several games">Compara vários jogos</dt><dd data-en="I pick the games, format, period and language. With a single game, the search goes deeper.">Escolho os jogos, o formato, o período e o idioma. Com um jogo só, a busca vai mais a fundo nele.</dd></div>
+      <div><dt data-en="Looks at small channels">Olha para os canais pequenos</dt><dd data-en="By default, it counts videos with 100k views or more on channels with up to 50k subscribers. Both limits can be changed on screen.">De início, conta vídeos com 100 mil views ou mais em canais de até 50 mil inscritos. Os dois limites mudam na tela.</dd></div>
+      <div><dt data-en="Shows what keeps coming back">Mostra o que se repete</dt><dd data-en="Length, topic, title style and phrases, always next to the rest of the search. Three videos per channel at most, so no single one becomes the pattern.">Duração, assunto, jeito do título e expressões, sempre ao lado do resto da busca. São no máximo três vídeos por canal, para nenhum virar o padrão sozinho.</dd></div>
+      <div><dt data-en="Takes the idea to a video">Leva a ideia até o vídeo</dt><dd data-en="In the Panel, each idea moves through cutting, editing and published, with the channel numbers below.">No Painel, cada ideia passa por cortando, editando e publicado, com os números do canal embaixo.</dd></div>
+    </dl>
+  </section>
+
+  <section class="secao grade">
+    <h2 data-en="What’s inside">O que tem dentro</h2>
+    <dl class="ficha grupo">
+      <div><dt data-en="Status">Estado</dt><dd data-en="In testing">Em teste</dd></div>
+      <div><dt data-en="Interface">Interface</dt><dd data-en="HTML, CSS and JavaScript, no libraries">HTML, CSS e JavaScript, sem biblioteca</dd></div>
+      <div><dt data-en="Data">Dados</dt><dd data-en="Official YouTube API, public numbers only">API oficial do YouTube, só números públicos</dd></div>
+      <div><dt data-en="Key">Chave</dt><dd data-en="My own, kept only in the browser">A minha, guardada só no navegador</dd></div>
+      <div><dt data-en="Expiry">Validade</dt><dd data-en="A saved search expires after 30 days">A busca salva vence em 30 dias</dd></div>
+      <div><dt data-en="Where it runs">Onde roda</dt><dd data-en="On Windows, with a local server">No Windows, com um servidor local</dd></div>
+    </dl>
+  </section>
+
+  <nav class="outros" aria-label="Outros programas">
+    <p class="rotulo" data-en="see also">veja também</p>
+    <div class="links">
+      <a href="nauticobot.html">NáuticoBot<span class="seta">→</span></a>
+      <a href="capivara.html">Capivara<span class="seta">→</span></a>
+      <a href="orbita.html">Órbita<span class="seta">→</span></a>
+    </div>
+  </nav>
+</main>
+
+<footer class="rodape" id="contato">
+  <div class="contato">
+    <p class="rotulo" data-en="contact">contato</p>
+    <nav class="links" aria-label="Contato">
+      <a href="https://github.com/rafamagsINTL">GitHub<span class="seta">↗</span></a>
+      <a href="https://www.linkedin.com/in/rafael-magalhaes8/">LinkedIn<span class="seta">↗</span></a>
+      <a href="https://www.youtube.com/@maga_raw">YouTube<span class="seta">↗</span></a>
+    </nav>
+  </div>
+  <p class="fim"><span>magaRAW, 2026</span><a href="privacy.html" data-en="privacy">privacidade</a></p>
+</footer>
+
+<script src="lingua.js?v=25"></script>
+<script src="rolagem.js?v=25"></script>
+<script src="cursor.js?v=25" defer></script>
+<script src="anima.js?v=30" defer></script>
+</body>
+</html>

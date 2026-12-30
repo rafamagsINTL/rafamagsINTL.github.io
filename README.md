@@ -10,6 +10,7 @@ para rodar sozinhas. Site estático (HTML, CSS e JavaScript), publicado pelo Git
 | `orbita.html` | Órbita: arquivos sempre iguais no Google Drive, no Linux e no Windows |
 | `nauticobot.html` | NáuticoBot: avisa quando um produto dos grupos de promoção chega ao menor preço |
 | `capivara.html` | Capivara (até 18/12/2026 "Lance a Lance"): analisa partidas do Chess.com com o Stockfish no navegador |
+| `radar.html` | Radar: mostra o que se repete nos vídeos de canais pequenos que foram muito vistos (telas com dados inventados) |
 | `lance-a-lance.html` | Só redireciona para `capivara.html` (links antigos) |
 | `privacy.html` | Política de privacidade da Órbita. O Google exige essa página para o login do Google Drive: **não apagar** |
 
@@ -37,5 +38,5 @@ Push na `main`: o GitHub Pages atualiza o site em cerca de 1 minuto. Ao mudar um
 
 ## Visual
 Escuro (`#0b0812`), roxo `#7444ec`, laranja `#ff7a1a` nos destaques. Fontes Archivo larga (nome e títulos),
-Instrument Sans (texto) e IBM Plex Mono (detalhes). Pouco texto, telas grandes numa moldura igual. As três soluções
+Instrument Sans (texto) e IBM Plex Mono (detalhes). Pouco texto, telas grandes numa moldura igual. As quatro soluções
 com o mesmo peso e o mesmo tipo de selo laranja de estado (por convite, em teste, em uso); versão só na página de cada uma. Referências: noth.in (nome gigante, entradas) e sites com figura em ASCII.
